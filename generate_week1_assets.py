@@ -186,6 +186,168 @@ PRODUCTS = {
         "material_note": "Embroidered Linen Spine",
         "handle": "/products/cuaderno-de-notas-umbel",
         "local": os.path.join(BASE_DIR, "work/umbel_final_1000.jpg")
+    },
+    # --- WEEK 2 PRODUCTS (DAYS 8–14) ---
+    "jarra_oiseaux": {
+        "title": "Oiseaux Ceramic Pitcher",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Hand-Painted Earthenware",
+        "handle": "/products/jarra-de-servicio-oiseaux-casa-lopez-paris",
+        "local": os.path.join(STD_DIR, "jarra-de-servicio-oiseaux-casa-lopez-paris/primary.jpg")
+    },
+    "hielera_blue_flower": {
+        "title": "Blue Flower Ceramic Ice Bucket",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Hand-Painted Ceramic & Crystal Finial",
+        "handle": "/products/hielera-de-ceramica-blue-flower-casa-lopez-paris",
+        "local": os.path.join(STD_DIR, "hielera-de-ceramica-blue-flower-casa-lopez-paris/primary.jpg")
+    },
+    "hielera_wish_me_luck": {
+        "title": "Wish Me Luck Ceramic Ice Bucket",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Glazed Botanical Ceramic",
+        "handle": "/products/hielera-de-ceramica-wish-me-luck-casa-lopez-paris",
+        "local": os.path.join(STD_DIR, "hielera-de-ceramica-wish-me-luck-casa-lopez-paris/primary.jpg")
+    },
+    "taza_miranda_kerr": {
+        "title": "Friendship Peony Teacup & Saucer",
+        "brand": "ROYAL ALBERT · ENGLAND",
+        "material_note": "Fine Bone China & 22K Gold",
+        "handle": "/products/taza-de-te-c-plato-royal-albert-x-miranda-kerr-friendship",
+        "local": os.path.join(STD_DIR, "taza-de-te-c-plato-royal-albert-x-miranda-kerr-friendship/primary.jpg")
+    },
+    "bandeja_miranda_kerr": {
+        "title": "Friendship Two-Tier Cake Stand",
+        "brand": "ROYAL ALBERT · ENGLAND",
+        "material_note": "Fine Bone China & Brass Handle",
+        "handle": "/products/bandeja-para-reposteria-royal-albert-miranda-kerr-friendship",
+        "local": os.path.join(STD_DIR, "bandeja-para-reposteria-royal-albert-miranda-kerr-friendship/primary.jpg")
+    },
+    "tetera_old_country": {
+        "title": "Old Country Roses Tea Service",
+        "brand": "ROYAL ALBERT · ENGLAND 1904",
+        "material_note": "Heritage Bone China & Gold Rim",
+        "handle": "/products/servidor-de-te-royal-albert-old-country-roses",
+        "local": os.path.join(STD_DIR, "servidor-de-te-royal-albert-old-country-roses/primary.jpg")
+    },
+    "marshall_middleton_cream": {
+        "title": "Middleton II Portable Speaker",
+        "brand": "MARSHALL · SOUND ARCHIVE",
+        "material_note": "Cream Textured Vinyl & Brass",
+        "handle": "/products/altavoz-portatil-middleton-ii-cream-marshall",
+        "local": os.path.join(STD_DIR, "altavoz-portatil-middleton-ii-cream-marshall/primary.jpg")
+    },
+    "marshall_emberton_black": {
+        "title": "Emberton III Portable Speaker",
+        "brand": "MARSHALL · SOUND ARCHIVE",
+        "material_note": "Black & Brass · 32h Playtime",
+        "handle": "/products/altavoz-portatil-emberton-iii-black-brass-marshall",
+        "local": os.path.join(STD_DIR, "altavoz-portatil-emberton-iii-black-brass-marshall/primary.jpg")
+    },
+    "libro_jazz_kissa": {
+        "title": "Jazz Kissa — Listening Culture",
+        "brand": "CURATED EDITIONS · MONOGRAPH",
+        "material_note": "Japanese Hi-Fi Audio Spaces",
+        "handle": "/products/jazz-kissa-the-soul-of-japanese-listening-culture",
+        "local": os.path.join(STD_DIR, "jazz-kissa-the-soul-of-japanese-listening-culture/primary.jpg")
+    },
+    "libro_jazz_covers": {
+        "title": "Jazz Covers — Collector’s Edition",
+        "brand": "TASCHEN · MUSIC ARCHIVE",
+        "material_note": "Illustrated Vinyl Anthology",
+        "handle": "/products/joaquim-paulo-jazz-covers",
+        "local": os.path.join(STD_DIR, "joaquim-paulo-jazz-covers/primary.jpg")
+    },
+    "plato_riviera_hoja": {
+        "title": "Riviera Botanical Leaf Plate",
+        "brand": "COSTA NOVA · PORTUGAL",
+        "material_note": "Christian Tortu Glazed Stoneware",
+        "handle": "/products/plato-llano-postre-costa-nova-riviera-22cm",
+        "local": os.path.join(STD_DIR, "plato-llano-postre-costa-nova-riviera-22cm/primary.jpg")
+    },
+    "tenedor_bambu": {
+        "title": "Panda Natural Bamboo Table Fork",
+        "brand": "SABRE · PARIS",
+        "material_note": "Natural Bamboo Root & Steel",
+        "handle": "/products/tenedor-de-mesa-bambu",
+        "local": os.path.join(STD_DIR, "tenedor-de-mesa-bambu/primary.jpg")
+    },
+    "ensaladera_perloa": {
+        "title": "Perloa Beaded Glass Bowl",
+        "brand": "CÔTÉ TABLE · PARIS",
+        "material_note": "Sculpted Beaded Rim · 21 cm",
+        "handle": "/products/ensaladera-perloa-21-cm-cote-table",
+        "local": os.path.join(STD_DIR, "ensaladera-perloa-21-cm-cote-table/primary.jpg")
+    },
+    "lampara_vert_olive": {
+        "title": "Amphora Ceramic Lamp · Vert Olive",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Glazed Earthenware Base",
+        "handle": "/products/pie-de-lampara-vert-olive-casa-lopez-paris",
+        "local": os.path.join(STD_DIR, "pie-de-lampara-vert-olive-casa-lopez-paris/primary.jpg")
+    },
+    "lampara_ecru": {
+        "title": "Amphora Ceramic Lamp · Ecru",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Hand-Thrown Ceramic Base",
+        "handle": "/products/pie-de-lampara-ecru-casa-lopez-paris",
+        "local": os.path.join(STD_DIR, "pie-de-lampara-ecru-casa-lopez-paris/primary.jpg")
+    },
+    "lampara_green": {
+        "title": "Amphora Ceramic Lamp · Green",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Emerald Glazed Ceramic Base",
+        "handle": "/products/pie-de-lampara-green-casa-lopez-paris",
+        "local": os.path.join(STD_DIR, "pie-de-lampara-green-casa-lopez-paris/primary.jpg")
+    },
+    "plancha_cirrus_sand": {
+        "title": "Cirrus 3 Iron Steamer · Sand",
+        "brand": "STEAMERY · STOCKHOLM",
+        "material_note": "Hybrid Garment Steamer & Iron",
+        "handle": "/products/plancha-cirrus-3-iron-sand-steamery",
+        "local": os.path.join(STD_DIR, "plancha-cirrus-3-iron-sand-steamery/primary.jpg")
+    },
+    "plancha_cirrus_charcoal": {
+        "title": "Cirrus 3 Iron Steamer · Charcoal",
+        "brand": "STEAMERY · STOCKHOLM",
+        "material_note": "Hybrid Garment Steamer & Iron",
+        "handle": "/products/plancha-cirrus-3-iron-charcoal-steamery",
+        "local": os.path.join(STD_DIR, "plancha-cirrus-3-iron-charcoal-steamery/primary.jpg")
+    },
+    "quitapelusas_pilo_sand": {
+        "title": "Pilo 2 Fabric Shaver · Sand",
+        "brand": "STEAMERY · STOCKHOLM",
+        "material_note": "Precision Knitwear Care",
+        "handle": "/products/quitapelusas-electrico-pilo-2-sand-steamery",
+        "local": os.path.join(STD_DIR, "quitapelusas-electrico-pilo-2-sand-steamery/primary.jpg")
+    },
+    "cepillo_textil_sand": {
+        "title": "Reusable Lint Brush · Sand",
+        "brand": "STEAMERY · STOCKHOLM",
+        "material_note": "Recycled SIS & Polyester Weave",
+        "handle": "/products/cepillo-de-cuidado-textil-sand-steamery",
+        "local": os.path.join(STD_DIR, "cepillo-de-cuidado-textil-sand-steamery/primary.jpg")
+    },
+    "juego_cuatro_raya": {
+        "title": "Four in a Row — Coffee Table Edition",
+        "brand": "PRINTWORKS · STOCKHOLM",
+        "material_note": "Lacquered Wood & Linen Box",
+        "handle": "/products/juego-cuatro-en-raya-printworks",
+        "local": os.path.join(STD_DIR, "juego-cuatro-en-raya-printworks/primary.jpg")
+    },
+    "ajedrez_printworks": {
+        "title": "Classic Chess — Coffee Table Game",
+        "brand": "PRINTWORKS · STOCKHOLM",
+        "material_note": "Sculpted Wooden Pieces",
+        "handle": "/products/ajedrez-clasico",
+        "local": os.path.join(STD_DIR, "ajedrez-clasico/primary.jpg")
+    },
+    "frescobol_printworks": {
+        "title": "Beach Club Frescobol Set",
+        "brand": "PRINTWORKS · STOCKHOLM",
+        "material_note": "Solid Wood & Neoprene Grip",
+        "handle": "/products/juego-de-raquetas-frescobol-printworks",
+        "local": os.path.join(STD_DIR, "juego-de-raquetas-frescobol-printworks/primary.jpg")
     }
 }
 
@@ -561,6 +723,35 @@ viana_fans_full = Image.open(os.path.join(STD_DIR, "abanico-de-lino-santanyi-the
 pearl_teapot_full = Image.open(os.path.join(STD_DIR, "lechera-pearl-10cl-costa-nova/sec_2_orig.jpg")).convert("RGB")
 perloa_teacup_full = Image.open(os.path.join(STD_DIR, "taza-de-cafe-c-plato-perloa-cote-table/sec_4_orig.jpg")).convert("RGB")
 
+# Week 2 Uncropped Photography (Days 8–14)
+oiseaux_salon_full = Image.open(os.path.join(STD_DIR, "jarra-de-servicio-oiseaux-casa-lopez-paris/sec_4_orig.jpg")).convert("RGB")
+blue_flower_bucket_full = Image.open(os.path.join(STD_DIR, "hielera-de-ceramica-blue-flower-casa-lopez-paris/sec_3_orig.jpg")).convert("RGB")
+wish_me_luck_bucket_full = Image.open(os.path.join(STD_DIR, "hielera-de-ceramica-wish-me-luck-casa-lopez-paris/sec_3_orig.jpg")).convert("RGB")
+
+miranda_picnic_full = Image.open(os.path.join(STD_DIR, "taza-de-te-c-plato-royal-albert-x-miranda-kerr-friendship/sec_4_orig.jpg")).convert("RGB")
+miranda_teacup_full = Image.open(os.path.join(STD_DIR, "taza-de-te-c-plato-royal-albert-x-miranda-kerr-friendship/sec_2_orig.jpg")).convert("RGB")
+old_country_roses_full = Image.open(os.path.join(STD_DIR, "servidor-de-te-royal-albert-old-country-roses/sec_3_orig.jpg")).convert("RGB")
+
+marshall_duo_full = Image.open(os.path.join(STD_DIR, "altavoz-portatil-middleton-ii-cream-marshall/sec_6_orig.jpg")).convert("RGB")
+jazz_kissa_full = Image.open(os.path.join(STD_DIR, "jazz-kissa-the-soul-of-japanese-listening-culture/primary.jpg")).convert("RGB")
+jazz_covers_full = Image.open(os.path.join(STD_DIR, "joaquim-paulo-jazz-covers/primary.jpg")).convert("RGB")
+
+riviera_garden_full = Image.open(os.path.join(STD_DIR, "plato-llano-postre-costa-nova-riviera-22cm/sec_4_orig.jpg")).convert("RGB")
+riviera_table_full = Image.open(os.path.join(STD_DIR, "plato-llano-postre-costa-nova-riviera-22cm/sec_3_orig.jpg")).convert("RGB")
+perloa_bowl_full = Image.open(os.path.join(STD_DIR, "ensaladera-perloa-21-cm-cote-table/sec_2_orig.jpg")).convert("RGB")
+
+lamp_vert_olive_full = Image.open(os.path.join(STD_DIR, "pie-de-lampara-vert-olive-casa-lopez-paris/sec_2_orig.jpg")).convert("RGB")
+lamp_ecru_full = Image.open(os.path.join(STD_DIR, "pie-de-lampara-ecru-casa-lopez-paris/sec_3_orig.jpg")).convert("RGB")
+lamp_green_full = Image.open(os.path.join(STD_DIR, "pie-de-lampara-green-casa-lopez-paris/sec_2_orig.jpg")).convert("RGB")
+
+steamery_duo_full = Image.open(os.path.join(STD_DIR, "plancha-cirrus-3-iron-sand-steamery/sec_6_orig.jpg")).convert("RGB")
+steamery_pilo_full = Image.open(os.path.join(STD_DIR, "quitapelusas-electrico-pilo-2-sand-steamery/sec_5_orig.jpg")).convert("RGB")
+steamery_brush_full = Image.open(os.path.join(STD_DIR, "cepillo-de-cuidado-textil-sand-steamery/sec_2_orig.jpg")).convert("RGB")
+
+printworks_four_full = Image.open(os.path.join(STD_DIR, "juego-cuatro-en-raya-printworks/sec_3_orig.jpg")).convert("RGB")
+printworks_chess_full = Image.open(os.path.join(STD_DIR, "ajedrez-clasico/sec_2_orig.jpg")).convert("RGB")
+printworks_frescobol_full = Image.open(os.path.join(STD_DIR, "juego-de-raquetas-frescobol-printworks/sec_4_orig.jpg")).convert("RGB")
+
 DAYS_SPEC = [
     {
         "day": 1,
@@ -615,6 +806,7 @@ DAYS_SPEC = [
         "edit_title": "The Mediterranean Table",
         "edit_sub": "Portugal & Paris",
         "products": ["plato_pearl", "ensaladera_pearl", "jarra_alheli"],
+        "ai_video_url": "assets/day_02/tiktok_reel_day_02.mp4",
         "ig_caption": "THE MEDITERRANEAN EDIT — Materiality and southern light.\n\nA timeless table lives in the dialogue between textures: unbleached linen, organic Portuguese stoneware from Costa Nova, and mouth-blown green ribbed glass by Côté Table Paris.\n\nDiscover the complete table edit through the product tags and the link in our bio.\n\n#NahiaHome #CostaNova #CoteTable #Tableware #SlowLiving #MediterraneanHome",
         "tiktok_caption": "THE MEDITERRANEAN EDIT · Layering Portuguese Pearl stoneware, raw linen, and Parisian ribbed glass for an effortless Mediterranean table. Explore the edit at nahiahome.com #NahiaHome #TableScape #InteriorDesign #Hosting #EuropeanHome",
         "audio_suggestion": "Stan Getz & João Gilberto — Corcovado (Instrumental)",
@@ -764,6 +956,182 @@ DAYS_SPEC = [
         "tiktok_caption": "LE DIMANCHE MATIN · Slow Sunday morning rituals with Portuguese Pearl stoneware and sculpted French glass. Discover the collection at nahiahome.com #NahiaHome #SundayMorning #SlowLiving #Ceramics #Tableware",
         "audio_suggestion": "Claude Debussy — Clair de Lune (Soft Morning Piano)",
         "itunes_query": "Claude Debussy Clair de Lune"
+    },
+    # --- WEEK 2 (DAYS 8–14) ---
+    {
+        "day": 8,
+        "date": "2026-11-09",
+        "weekday": "Monday · Nov 9",
+        "edit_number": "THE PARISIAN SALON",
+        "title": "Casa López Hand-Painted Ceramics",
+        "pillar": "Iconic Objects & Provenance",
+        "cover_bg": oiseaux_salon_full,
+        "cover_focus": (0.5, 0.5),
+        "cover_line1": "The Parisian Salon",
+        "slide2_img": blue_flower_bucket_full,
+        "slide2_focus": (0.5, 0.5),
+        "slide2_kicker": "CASA LÓPEZ · PARIS",
+        "slide2_head": "Blue Flower Ceramic & Crystal",
+        "slide3_img": wish_me_luck_bucket_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "HAND-PAINTED EARTHENWARE",
+        "slide3_head": "Botanical Motifs for the Table",
+        "edit_title": "Casa López Ceramics",
+        "edit_sub": "Parisian Artisanal Heritage",
+        "products": ["jarra_oiseaux", "hielera_blue_flower", "hielera_wish_me_luck"],
+        "ig_caption": "THE PARISIAN SALON — Hand-painted ceramics by Casa López Paris.\n\nFrom the Oiseaux serving pitcher to the Blue Flower and Wish Me Luck ceramic ice buckets—equally at home holding chilled bottles or fresh market stems.\n\nExplore the Casa López collection via the product tags and the link in our bio.\n\n#NahiaHome #CasaLopez #ParisianInteriors #HandPaintedCeramics #ArtDeLaTable #QuietLuxury",
+        "tiktok_caption": "THE PARISIAN SALON · Hand-painted earthenware pitchers and ceramic ice buckets by Casa López Paris. Discover the collection at nahiahome.com #NahiaHome #CasaLopez #ParisianStyle #Ceramics #InteriorStyling",
+        "audio_suggestion": "Charles Trenet — La Mer (Acoustic Instrumental)"
+    },
+    {
+        "day": 9,
+        "date": "2026-11-10",
+        "weekday": "Tuesday · Nov 10",
+        "edit_number": "THE TEA EDIT",
+        "title": "Royal Albert Fine Bone China",
+        "pillar": "The Art of Hosting",
+        "cover_bg": miranda_picnic_full,
+        "cover_focus": (0.5, 0.55),
+        "cover_line1": "Afternoon Tea in Bloom",
+        "slide2_img": miranda_teacup_full,
+        "slide2_focus": (0.5, 0.5),
+        "slide2_kicker": "ROYAL ALBERT × MIRANDA KERR",
+        "slide2_head": "Peonies & 22-Carat Gold Trim",
+        "slide3_img": old_country_roses_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "ENGLISH HERITAGE · EST. 1904",
+        "slide3_head": "The Old Country Roses Service",
+        "edit_title": "The English Tea Table",
+        "edit_sub": "Royal Albert · Fine Bone China",
+        "products": ["taza_miranda_kerr", "bandeja_miranda_kerr", "tetera_old_country"],
+        "ig_caption": "THE TEA EDIT — Afternoon tea in full bloom.\n\nDelicate peony illustrations and 22-carat gold accents from the Royal Albert × Miranda Kerr Friendship collection, alongside the iconic Old Country Roses bone china tea service.\n\nDiscover the complete afternoon tea edit via the link in our bio.\n\n#NahiaHome #RoyalAlbert #AfternoonTea #FineBoneChina #TeaRitual #TableStyling",
+        "tiktok_caption": "THE TEA EDIT · Fine English bone china by Royal Albert: peony teacups, two-tier cake stands, and 22-carat gold rims. Explore at nahiahome.com #NahiaHome #RoyalAlbert #AfternoonTea #Tableware #EnglishHeritage",
+        "audio_suggestion": "Max Richter — On the Nature of Daylight (Strings)"
+    },
+    {
+        "day": 10,
+        "date": "2026-11-11",
+        "weekday": "Wednesday · Nov 11",
+        "edit_number": "THE SOUND EDIT",
+        "title": "Marshall Audio & Jazz Culture",
+        "pillar": "Curated Edits & Books",
+        "cover_bg": marshall_duo_full,
+        "cover_focus": (0.5, 0.5),
+        "cover_line1": "The Listening Room",
+        "slide2_img": jazz_kissa_full,
+        "slide2_focus": (0.5, 0.5),
+        "slide2_kicker": "JAPANESE HI-FI CULTURE",
+        "slide2_head": "Jazz Kissa Listening Spaces",
+        "slide3_img": jazz_covers_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "TASCHEN · MUSIC ARCHIVE",
+        "slide3_head": "The Golden Era of Vinyl",
+        "edit_title": "The Sound & Vinyl Edit",
+        "edit_sub": "Marshall & Curated Monographs",
+        "products": ["marshall_middleton_cream", "marshall_emberton_black", "libro_jazz_kissa", "libro_jazz_covers"],
+        "ig_caption": "THE SOUND EDIT — Warm acoustics and visual rhythm.\n\nMarshall’s portable Middleton II in Cream and Emberton III in Black & Brass, paired with 'Jazz Kissa'—an intimate portrait of Japan’s hi-fi listening bars—and Taschen’s 'Jazz Covers' anthology.\n\nExplore the sound and book collection at nahiahome.com.\n\n#NahiaHome #Marshall #JazzKissa #ListeningRoom #VinylCulture #InteriorDesign",
+        "tiktok_caption": "THE SOUND EDIT · Creating the ultimate listening corner with Marshall Cream & Brass audio and our curated jazz monographs. Discover at nahiahome.com #NahiaHome #MarshallSpeaker #JazzKissa #ListeningRoom #HomeDesign",
+        "audio_suggestion": "Miles Davis — Flamenco Sketches (Kind of Blue Vinyl)"
+    },
+    {
+        "day": 11,
+        "date": "2026-11-12",
+        "weekday": "Thursday · Nov 12",
+        "edit_number": "THE BOTANICAL TABLE",
+        "title": "Costa Nova Riviera & Sabre Bamboo",
+        "pillar": "The Art of Hosting",
+        "cover_bg": riviera_garden_full,
+        "cover_focus": (0.5, 0.5),
+        "cover_line1": "The Botanical Table",
+        "slide2_img": riviera_table_full,
+        "slide2_focus": (0.5, 0.5),
+        "slide2_kicker": "CHRISTIAN TORTU × COSTA NOVA",
+        "slide2_head": "Botanical Glazes & Natural Bamboo",
+        "slide3_img": perloa_bowl_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "CÔTÉ TABLE · PARIS",
+        "slide3_head": "Beaded Glass for Autumn Gatherings",
+        "edit_title": "The Botanical Table Edit",
+        "edit_sub": "Costa Nova, Sabre & Côté Table",
+        "products": ["plato_riviera_hoja", "plato_pearl", "tenedor_bambu", "ensaladera_perloa"],
+        "ig_caption": "THE BOTANICAL TABLE — Designed by Parisian florist Christian Tortu for Costa Nova.\n\nSculpted Riviera botanical leaf plates layered over white Pearl stoneware, paired with Sabre Paris natural bamboo cutlery and Côté Table’s beaded Perloa glass bowl.\n\nShop the complete table setting through the product tags and the link in our bio.\n\n#NahiaHome #CostaNovaRiviera #SabreParis #CoteTable #TableScape #BotanicalTable",
+        "tiktok_caption": "THE BOTANICAL TABLE · Layering Christian Tortu leaf ceramics, Sabre Paris bamboo cutlery, and beaded French glass. Shop the table at nahiahome.com #NahiaHome #TableStyling #SabreParis #CostaNova #Hosting",
+        "audio_suggestion": "Antônio Carlos Jobim — Wave (Instrumental Guitar)"
+    },
+    {
+        "day": 12,
+        "date": "2026-11-13",
+        "weekday": "Friday · Nov 13",
+        "edit_number": "THE LIGHTING EDIT",
+        "title": "Casa López Ceramic Amphora Lamps",
+        "pillar": "Iconic Objects & Provenance",
+        "cover_bg": lamp_vert_olive_full,
+        "cover_focus": (0.5, 0.5),
+        "cover_line1": "Warm Interior Light",
+        "slide2_img": lamp_ecru_full,
+        "slide2_focus": (0.5, 0.5),
+        "slide2_kicker": "CASA LÓPEZ · PARIS",
+        "slide2_head": "Glazed Amphora in Ecru",
+        "slide3_img": lamp_green_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "ARTISANAL CERAMIC LIGHTING",
+        "slide3_head": "Emerald Glaze & Pleated Shades",
+        "edit_title": "The Ceramic Lighting Edit",
+        "edit_sub": "Casa López · Paris",
+        "products": ["lampara_vert_olive", "lampara_ecru", "lampara_green"],
+        "ig_caption": "THE LIGHTING EDIT — Sculptural ceramic lighting by Casa López Paris.\n\nHand-thrown earthenware amphora lamp bases in Vert Olive, Ecru, and Emerald Green, designed to cast a warm, intimate glow across living spaces and bedside tables.\n\nDiscover the lighting collection via the link in our bio.\n\n#NahiaHome #CasaLopez #CeramicLamps #InteriorLighting #ParisianHome #WorldOfInteriors",
+        "tiktok_caption": "THE LIGHTING EDIT · Hand-thrown ceramic amphora lamps by Casa López Paris in Vert Olive, Ecru, and Emerald Green. Explore at nahiahome.com #NahiaHome #InteriorLighting #CasaLopez #ParisianInteriors #QuietLuxury",
+        "audio_suggestion": "Bill Evans Trio — Peace Piece (Solo Piano)"
+    },
+    {
+        "day": 13,
+        "date": "2026-11-14",
+        "weekday": "Saturday · Nov 14",
+        "edit_number": "THE NORDIC WARDROBE",
+        "title": "Steamery Stockholm Garment Care",
+        "pillar": "Slow Living Rituals",
+        "cover_bg": steamery_duo_full,
+        "cover_focus": (0.52, 0.5),
+        "cover_line1": "Nordic Textile Care",
+        "slide2_img": steamery_pilo_full,
+        "slide2_focus": (0.58, 0.5),
+        "slide2_kicker": "STEAMERY · STOCKHOLM",
+        "slide2_head": "Restoring Fine Knitwear & Wool",
+        "slide3_img": steamery_brush_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "SUSTAINABLE WARDROBE CARE",
+        "slide3_head": "Minimalist Tools in Warm Sand",
+        "edit_title": "The Garment Care Edit",
+        "edit_sub": "Steamery · Stockholm",
+        "products": ["plancha_cirrus_sand", "plancha_cirrus_charcoal", "quitapelusas_pilo_sand", "cepillo_textil_sand"],
+        "ig_caption": "THE NORDIC WARDROBE — Caring for the textiles you love.\n\nEngineered in Stockholm by Steamery: the Cirrus 3 hybrid iron steamer in Sand and Charcoal, the Pilo 2 fabric shaver for cashmere and wool, and the reusable lint brush.\n\nExplore the complete garment care collection at nahiahome.com.\n\n#NahiaHome #Steamery #ScandinavianDesign #WardrobeCare #SlowFashion #MinimalistHome",
+        "tiktok_caption": "THE NORDIC WARDROBE · Scandinavian garment care by Steamery Stockholm: the Cirrus 3 iron steamer and Pilo 2 fabric shaver. Shop at nahiahome.com #NahiaHome #Steamery #ScandinavianHome #WardrobeEssentials #QuietLuxury",
+        "audio_suggestion": "Ólafur Arnalds — Saman (Ambient Piano)"
+    },
+    {
+        "day": 14,
+        "date": "2026-11-15",
+        "weekday": "Sunday · Nov 15",
+        "edit_number": "THE SUNDAY SALON",
+        "title": "Printworks Coffee Table Games",
+        "pillar": "Slow Sunday Living",
+        "cover_bg": printworks_four_full,
+        "cover_focus": (0.5, 0.5),
+        "cover_line1": "The Sunday Salon",
+        "slide2_img": printworks_chess_full,
+        "slide2_focus": (0.5, 0.5),
+        "slide2_kicker": "PRINTWORKS · STOCKHOLM",
+        "slide2_head": "Classic Chess Designed for Display",
+        "slide3_img": printworks_frescobol_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "LEISURE & OUTDOOR CLUB",
+        "slide3_head": "Sunlit Afternoons by the Coast",
+        "edit_title": "The Art of Leisure",
+        "edit_sub": "Printworks · Stockholm",
+        "products": ["juego_cuatro_raya", "ajedrez_printworks", "frescobol_printworks"],
+        "ig_caption": "THE SUNDAY SALON — Classic games reimagined as coffee table objects.\n\nDesigned in Stockholm by Printworks: tactile linen-bound editions of Four in a Row and Classic Chess, alongside the solid wood Beach Club Frescobol set.\n\nDiscover our curated games and gift collection via the link in our bio.\n\n#NahiaHome #Printworks #CoffeeTableGames #SundayLiving #InteriorObjects #GiftEdit",
+        "tiktok_caption": "THE SUNDAY SALON · Classic games designed to stay on display: Printworks Four in a Row, Classic Chess, and Beach Club Frescobol. Shop at nahiahome.com #NahiaHome #Printworks #CoffeeTableDecor #SundayVibes #GiftIdeas",
+        "audio_suggestion": "Yann Tiersen — Comptine d'un autre été (Piano)"
     }
 ]
 
