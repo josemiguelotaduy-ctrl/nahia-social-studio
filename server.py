@@ -4,7 +4,7 @@ Nahia Home — Editorial Social Studio Server (Port 8090)
 Serves the interactive Instagram & TikTok Live Preview Dashboard and handles
 1-click publishing actions (Clipboard copy, Finder asset reveal, Graph API / Studio launch).
 """
-import http.server, json, os, subprocess, urllib.parse, urllib.request, urllib.error
+import http.server, json, os, shutil, subprocess, urllib.parse, urllib.request, urllib.error
 
 STUDIO_DIR = os.path.dirname(os.path.abspath(__file__))
 BASE_DIR = os.path.dirname(STUDIO_DIR)
@@ -100,11 +100,35 @@ class StudioHandler(http.server.SimpleHTTPRequestHandler):
                            "highlighted & launched TikTok Studio Upload. Drag the MP4 in and press Cmd+V!"
             })
 
-        elif self.path == "/api/reveal-folder":
+        elif self.path == "/api/reveal-folder" or self.path == "/api/download-all-slides":
             day = int(payload.get("day", 1))
-            day_folder = os.path.join(STUDIO_DIR, "assets", f"day_{day:02d}", "ig_slide_1_cover.jpg")
-            subprocess.Popen(["open", "-R", day_folder])
-            return self._send_json({"ok": True})
+            caption = payload.get("caption", "")
+            if caption:
+                copy_to_clipboard(caption)
+            day_dir = os.path.join(STUDIO_DIR, "assets", f"day_{day:02d}")
+            dl_dir = os.path.expanduser(f"~/Downloads/Nahia_Day_{day:02d}")
+            os.makedirs(dl_dir, exist_ok=True)
+            copied = []
+            slide_names = [
+                "ig_slide_1_cover.jpg",
+                "ig_slide_2_detail.jpg",
+                "ig_slide_3_story.jpg",
+                "ig_slide_4_shop_edit.jpg"
+            ]
+            for idx_s, sname in enumerate(slide_names, 1):
+                src_p = os.path.join(day_dir, sname)
+                if os.path.exists(src_p):
+                    dst_p = os.path.join(dl_dir, f"nahia_day_{day:02d}_slide_{idx_s}.jpg")
+                    shutil.copy2(src_p, dst_p)
+                    copied.append(dst_p)
+            vid_p = os.path.join(day_dir, f"tiktok_reel_day_{day:02d}.mp4")
+            if os.path.exists(vid_p):
+                dst_v = os.path.join(dl_dir, f"nahia_day_{day:02d}_ai_video.mp4")
+                shutil.copy2(vid_p, dst_v)
+                copied.append(dst_v)
+            if copied:
+                subprocess.Popen(["open", dl_dir])
+            return self._send_json({"ok": True, "folder": dl_dir, "count": len(copied)})
 
         elif self.path == "/api/update-status":
             day = int(payload.get("day", 1))

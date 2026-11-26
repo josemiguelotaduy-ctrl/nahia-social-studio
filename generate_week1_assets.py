@@ -10,7 +10,7 @@ and 9:16 Vertical Instagram Reels & TikTok Videos (MP4 with embedded stereo AAC 
 - Curated Edit (Slide 4) ONLY includes products that actually appear in Slides 1, 2, and 3 of that post
 - Every 9:16 video is generated for both Instagram Reels and TikTok with its editorial music track embedded inside the MP4
 """
-import os, json, math, urllib.request, urllib.parse, subprocess, shutil
+import os, json, math, urllib.request, urllib.parse, subprocess, shutil, zipfile
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
@@ -777,7 +777,7 @@ DAYS_SPEC = [
         "edit_title": "The Abeille Collection",
         "edit_sub": "La Rochère · France",
         "products": ["vaso_abeille", "copa_abeille_verde", "jarra_abeille", "jarra_soplado_abeille"],
-        "ig_caption": "THE TABLE EDIT — L’Art de la Table.\n\nCrafted in France’s oldest working glassworks (established in 1475), our La Rochère Abeille glassware brings architectural weight, warm refraction, and the signature bee relief to the everyday table.\n\nExplore the complete collection via the product tags and the link in our bio.\n\n#NahiaHome #LaRochere #ArtDeLaTable #FrenchGlassware #TableStyling #QuietLuxury",
+        "ig_caption": "THE TABLE EDIT — L’Art de la Table.\n\nCrafted in France’s oldest working glassworks (established in 1475), our La Rochère Abeille glassware brings architectural weight, warm refraction, and the signature bee relief to the everyday table.\n\nExplore the complete collection via the product tags and the link in our bio.\n\n#NahiaHome #LaRochere #ArtDeLaTable #FrenchGlassware #TableStyling",
         "tiktok_caption": "THE TABLE EDIT · Crafted in France since 1475. The iconic Abeille glassware collection by La Rochère, curated for timeless tables. Discover the edit at nahiahome.com #NahiaHome #LaRochere #TableStyling #FrenchGlassware #QuietLuxury",
         "audio_suggestion": "Chet Baker — Almost Blue (Instrumental Vinyl)",
         "itunes_query": "Chet Baker Almost Blue"
@@ -807,7 +807,7 @@ DAYS_SPEC = [
         "edit_sub": "Portugal & Paris",
         "products": ["plato_pearl", "ensaladera_pearl", "jarra_alheli"],
         "ai_video_url": "assets/day_02/tiktok_reel_day_02.mp4",
-        "ig_caption": "THE MEDITERRANEAN EDIT — Materiality and southern light.\n\nA timeless table lives in the dialogue between textures: unbleached linen, organic Portuguese stoneware from Costa Nova, and mouth-blown green ribbed glass by Côté Table Paris.\n\nDiscover the complete table edit through the product tags and the link in our bio.\n\n#NahiaHome #CostaNova #CoteTable #Tableware #SlowLiving #MediterraneanHome",
+        "ig_caption": "THE MEDITERRANEAN EDIT — Materiality and southern light.\n\nA timeless table lives in the dialogue between textures: unbleached linen, organic Portuguese stoneware from Costa Nova, and mouth-blown green ribbed glass by Côté Table Paris.\n\nDiscover the complete table edit through the product tags and the link in our bio.\n\n#NahiaHome #CostaNova #CoteTable #Tableware #MediterraneanHome",
         "tiktok_caption": "THE MEDITERRANEAN EDIT · Layering Portuguese Pearl stoneware, raw linen, and Parisian ribbed glass for an effortless Mediterranean table. Explore the edit at nahiahome.com #NahiaHome #TableScape #InteriorDesign #Hosting #EuropeanHome",
         "audio_suggestion": "Stan Getz & João Gilberto — Corcovado (Instrumental)",
         "itunes_query": "Stan Getz Joao Gilberto Corcovado"
@@ -836,7 +836,7 @@ DAYS_SPEC = [
         "edit_title": "The Exterior Sanctuary",
         "edit_sub": "Livlig & The Viana Fan",
         "products": ["manguera_green_livlig", "soporte_livlig", "grifo_livlig", "abanico_viana"],
-        "ig_caption": "THE EXTERIOR EDIT — The garden as an architectural extension of the home.\n\nFrom Livlig’s sage green garden hoses, wall holders, and solid brass taps to the handcrafted linen of The Viana Fan, every exterior detail deserves quiet elegance.\n\nExplore the garden and outdoor collection via the link in our bio.\n\n#NahiaHome #Livlig #GardenArchitecture #OutdoorLiving #TerraceDesign #QuietLuxury",
+        "ig_caption": "THE EXTERIOR EDIT — The garden as an architectural extension of the home.\n\nFrom Livlig’s sage green garden hoses, wall holders, and solid brass taps to the handcrafted linen of The Viana Fan, every exterior detail deserves quiet elegance.\n\nExplore the garden and outdoor collection via the link in our bio.\n\n#NahiaHome #Livlig #GardenArchitecture #OutdoorLiving #TerraceDesign",
         "tiktok_caption": "THE EXTERIOR EDIT · Elevating the garden sanctuary with solid brass taps, sage green hardware by Livlig, and handmade Spanish linen. Discover more at nahiahome.com #NahiaHome #GardenDesign #ExteriorDesign #LuxuryHome #OutdoorLiving",
         "audio_suggestion": "Ludovico Einaudi — Una Mattina (Acoustic Piano)",
         "itunes_query": "Ludovico Einaudi Una Mattina"
@@ -865,7 +865,7 @@ DAYS_SPEC = [
         "edit_title": "The Reading Sanctuary",
         "edit_sub": "Art Books & Fine Stoneware",
         "products": ["libro_slim", "taza_pearl", "libro_lemon", "cuaderno_umbel"],
-        "ig_caption": "THE LIVING EDIT — The art of styling quiet corners.\n\nLarge-format illustrated monographs including Slim Aarons’ 'La Dolce Vita' and Taschen’s 'The Gourmand’s Lemon', paired with botanical linen stationery and Costa Nova stoneware.\n\nDiscover our curated library and home objects at nahiahome.com.\n\n#NahiaHome #CoffeeTableBooks #SlimAarons #InteriorStyling #ArchitecturalDigest #HomeEdit",
+        "ig_caption": "THE LIVING EDIT — The art of styling quiet corners.\n\nLarge-format illustrated monographs including Slim Aarons’ 'La Dolce Vita' and Taschen’s 'The Gourmand’s Lemon', paired with botanical linen stationery and Costa Nova stoneware.\n\nDiscover our curated library and home objects at nahiahome.com.\n\n#NahiaHome #CoffeeTableBooks #SlimAarons #InteriorStyling #HomeEdit",
         "tiktok_caption": "THE LIVING EDIT · Styling a travertine side table with large-format Slim Aarons photography, Taschen monographs, and botanical linen stationery. Shop the edit at nahiahome.com #NahiaHome #CoffeeTableBooks #SlimAarons #InteriorStyling #HomeDecor",
         "audio_suggestion": "Erik Satie — Gymnopédie No. 1 (Warm Vinyl)",
         "itunes_query": "Erik Satie Gymnopedie No 1"
@@ -894,7 +894,7 @@ DAYS_SPEC = [
         "edit_title": "Dinner by Candlelight",
         "edit_sub": "The Weekend Hosting Edit",
         "products": ["copa_abeille_verde", "vaso_abeille", "mantel_casalopez", "servilleta_emperatriz"],
-        "ig_caption": "THE WEEKEND TABLE — The art of gathering at dusk.\n\nPure woven placemats and botanical embroidered linen napkins by Casa López Paris, paired with the warm olive glow of our La Rochère Abeille crystal.\n\nEvery piece on this table is tagged in the post and available via the link in our bio.\n\n#NahiaHome #TableSetting #ArtOfHosting #LaRochere #CasaLopez #EveningTable",
+        "ig_caption": "THE WEEKEND TABLE — The art of gathering at dusk.\n\nPure woven placemats and botanical embroidered linen napkins by Casa López Paris, paired with the warm olive glow of our La Rochère Abeille crystal.\n\nEvery piece on this table is tagged in the post and available via the link in our bio.\n\n#NahiaHome #TableSetting #ArtOfHosting #LaRochere #CasaLopez",
         "tiktok_caption": "THE WEEKEND TABLE · Setting the mood for Friday evening: tall taper candles, olive-green French crystal, and Casa López Paris table linens. Discover the look at nahiahome.com #NahiaHome #DinnerParty #TableSetting #ArtOfHosting #QuietLuxury",
         "audio_suggestion": "Dalida & Alain Delon — Paroles, Paroles (Instrumental Lounge)",
         "itunes_query": "Dalida Alain Delon Paroles Paroles"
@@ -923,7 +923,7 @@ DAYS_SPEC = [
         "edit_title": "Objects to Treasure",
         "edit_sub": "The Nahia Home Gift Edit",
         "products": ["jarra_abeille", "minibol_abeille", "abanico_viana"],
-        "ig_caption": "THE GIFT EDIT — The art of gifting objects that endure.\n\nA curated selection of distinctive European pieces: our 1L Abeille crystal pitcher and mini bowls from France’s oldest glassworks, paired with handcrafted Spanish linen fans by The Viana Fan.\n\nSave this edit for the upcoming season or explore the collection at nahiahome.com.\n\n#NahiaHome #GiftGuide #ObjectsOfDesire #LaRochere #InteriorGifts #EuropeanDesign",
+        "ig_caption": "THE GIFT EDIT — The art of gifting objects that endure.\n\nA curated selection of distinctive European pieces: our 1L Abeille crystal pitcher and mini bowls from France’s oldest glassworks, paired with handcrafted Spanish linen fans by The Viana Fan.\n\nSave this edit for the upcoming season or explore the collection at nahiahome.com.\n\n#NahiaHome #GiftGuide #ObjectsOfDesire #LaRochere #EuropeanDesign",
         "tiktok_caption": "THE GIFT EDIT · Curated European home gifts that feel like a Parisian gallery find. Save this edit for the upcoming season. #NahiaHome #GiftGuide #HolidayGifts #HomeDecor #ParisianStyle",
         "audio_suggestion": "Françoise Hardy — Le temps de l'amour (Acoustic Instrumental)",
         "itunes_query": "Francoise Hardy Le temps de l amour"
@@ -952,7 +952,7 @@ DAYS_SPEC = [
         "edit_title": "The Sunday Morning Edit",
         "edit_sub": "Costa Nova & Côté Table",
         "products": ["tetera_pearl", "lechera_pearl", "taza_perloa", "ensaladera_pearl"],
-        "ig_caption": "LE DIMANCHE MATIN — Unrushed Sunday mornings.\n\nThe Pearl infuser teapot, creamer, and scalloped bowl by Costa Nova on natural marble, paired with Côté Table’s beaded Perloa glass cup and saucer.\n\nDiscover this week’s most loved pieces via the link in our bio.\n\n#NahiaHome #SundayMorning #SlowLiving #CostaNovaPearl #ArtDeVivre #MorningRitual",
+        "ig_caption": "LE DIMANCHE MATIN — Unrushed Sunday mornings.\n\nThe Pearl infuser teapot, creamer, and scalloped bowl by Costa Nova on natural marble, paired with Côté Table’s beaded Perloa glass cup and saucer.\n\nDiscover this week’s most loved pieces via the link in our bio.\n\n#NahiaHome #SundayMorning #SlowLiving #CostaNovaPearl #MorningRitual",
         "tiktok_caption": "LE DIMANCHE MATIN · Slow Sunday morning rituals with Portuguese Pearl stoneware and sculpted French glass. Discover the collection at nahiahome.com #NahiaHome #SundayMorning #SlowLiving #Ceramics #Tableware",
         "audio_suggestion": "Claude Debussy — Clair de Lune (Soft Morning Piano)",
         "itunes_query": "Claude Debussy Clair de Lune"
@@ -979,7 +979,7 @@ DAYS_SPEC = [
         "edit_title": "Casa López Ceramics",
         "edit_sub": "Parisian Artisanal Heritage",
         "products": ["jarra_oiseaux", "hielera_blue_flower", "hielera_wish_me_luck"],
-        "ig_caption": "THE PARISIAN SALON — Hand-painted ceramics by Casa López Paris.\n\nFrom the Oiseaux serving pitcher to the Blue Flower and Wish Me Luck ceramic ice buckets—equally at home holding chilled bottles or fresh market stems.\n\nExplore the Casa López collection via the product tags and the link in our bio.\n\n#NahiaHome #CasaLopez #ParisianInteriors #HandPaintedCeramics #ArtDeLaTable #QuietLuxury",
+        "ig_caption": "THE PARISIAN SALON — Hand-painted ceramics by Casa López Paris.\n\nFrom the Oiseaux serving pitcher to the Blue Flower and Wish Me Luck ceramic ice buckets—equally at home holding chilled bottles or fresh market stems.\n\nExplore the Casa López collection via the product tags and the link in our bio.\n\n#NahiaHome #CasaLopez #ParisianInteriors #HandPaintedCeramics #ArtDeLaTable",
         "tiktok_caption": "THE PARISIAN SALON · Hand-painted earthenware pitchers and ceramic ice buckets by Casa López Paris. Discover the collection at nahiahome.com #NahiaHome #CasaLopez #ParisianStyle #Ceramics #InteriorStyling",
         "audio_suggestion": "Charles Trenet — La Mer (Acoustic Instrumental)"
     },
@@ -1004,7 +1004,7 @@ DAYS_SPEC = [
         "edit_title": "The English Tea Table",
         "edit_sub": "Royal Albert · Fine Bone China",
         "products": ["taza_miranda_kerr", "bandeja_miranda_kerr", "tetera_old_country"],
-        "ig_caption": "THE TEA EDIT — Afternoon tea in full bloom.\n\nDelicate peony illustrations and 22-carat gold accents from the Royal Albert × Miranda Kerr Friendship collection, alongside the iconic Old Country Roses bone china tea service.\n\nDiscover the complete afternoon tea edit via the link in our bio.\n\n#NahiaHome #RoyalAlbert #AfternoonTea #FineBoneChina #TeaRitual #TableStyling",
+        "ig_caption": "THE TEA EDIT — Afternoon tea in full bloom.\n\nDelicate peony illustrations and 22-carat gold accents from the Royal Albert × Miranda Kerr Friendship collection, alongside the iconic Old Country Roses bone china tea service.\n\nDiscover the complete afternoon tea edit via the link in our bio.\n\n#NahiaHome #RoyalAlbert #AfternoonTea #FineBoneChina #TableStyling",
         "tiktok_caption": "THE TEA EDIT · Fine English bone china by Royal Albert: peony teacups, two-tier cake stands, and 22-carat gold rims. Explore at nahiahome.com #NahiaHome #RoyalAlbert #AfternoonTea #Tableware #EnglishHeritage",
         "audio_suggestion": "Max Richter — On the Nature of Daylight (Strings)"
     },
@@ -1029,7 +1029,7 @@ DAYS_SPEC = [
         "edit_title": "The Sound & Vinyl Edit",
         "edit_sub": "Marshall & Curated Monographs",
         "products": ["marshall_middleton_cream", "marshall_emberton_black", "libro_jazz_kissa", "libro_jazz_covers"],
-        "ig_caption": "THE SOUND EDIT — Warm acoustics and visual rhythm.\n\nMarshall’s portable Middleton II in Cream and Emberton III in Black & Brass, paired with 'Jazz Kissa'—an intimate portrait of Japan’s hi-fi listening bars—and Taschen’s 'Jazz Covers' anthology.\n\nExplore the sound and book collection at nahiahome.com.\n\n#NahiaHome #Marshall #JazzKissa #ListeningRoom #VinylCulture #InteriorDesign",
+        "ig_caption": "THE SOUND EDIT — Warm acoustics and visual rhythm.\n\nMarshall’s portable Middleton II in Cream and Emberton III in Black & Brass, paired with 'Jazz Kissa'—an intimate portrait of Japan’s hi-fi listening bars—and Taschen’s 'Jazz Covers' anthology.\n\nExplore the sound and book collection at nahiahome.com.\n\n#NahiaHome #Marshall #JazzKissa #ListeningRoom #VinylCulture",
         "tiktok_caption": "THE SOUND EDIT · Creating the ultimate listening corner with Marshall Cream & Brass audio and our curated jazz monographs. Discover at nahiahome.com #NahiaHome #MarshallSpeaker #JazzKissa #ListeningRoom #HomeDesign",
         "audio_suggestion": "Miles Davis — Flamenco Sketches (Kind of Blue Vinyl)"
     },
@@ -1054,7 +1054,7 @@ DAYS_SPEC = [
         "edit_title": "The Botanical Table Edit",
         "edit_sub": "Costa Nova, Sabre & Côté Table",
         "products": ["plato_riviera_hoja", "plato_pearl", "tenedor_bambu", "ensaladera_perloa"],
-        "ig_caption": "THE BOTANICAL TABLE — Designed by Parisian florist Christian Tortu for Costa Nova.\n\nSculpted Riviera botanical leaf plates layered over white Pearl stoneware, paired with Sabre Paris natural bamboo cutlery and Côté Table’s beaded Perloa glass bowl.\n\nShop the complete table setting through the product tags and the link in our bio.\n\n#NahiaHome #CostaNovaRiviera #SabreParis #CoteTable #TableScape #BotanicalTable",
+        "ig_caption": "THE BOTANICAL TABLE — Designed by Parisian florist Christian Tortu for Costa Nova.\n\nSculpted Riviera botanical leaf plates layered over white Pearl stoneware, paired with Sabre Paris natural bamboo cutlery and Côté Table’s beaded Perloa glass bowl.\n\nShop the complete table setting through the product tags and the link in our bio.\n\n#NahiaHome #CostaNovaRiviera #SabreParis #CoteTable #TableScape",
         "tiktok_caption": "THE BOTANICAL TABLE · Layering Christian Tortu leaf ceramics, Sabre Paris bamboo cutlery, and beaded French glass. Shop the table at nahiahome.com #NahiaHome #TableStyling #SabreParis #CostaNova #Hosting",
         "audio_suggestion": "Antônio Carlos Jobim — Wave (Instrumental Guitar)"
     },
@@ -1079,7 +1079,7 @@ DAYS_SPEC = [
         "edit_title": "The Ceramic Lighting Edit",
         "edit_sub": "Casa López · Paris",
         "products": ["lampara_vert_olive", "lampara_ecru", "lampara_green"],
-        "ig_caption": "THE LIGHTING EDIT — Sculptural ceramic lighting by Casa López Paris.\n\nHand-thrown earthenware amphora lamp bases in Vert Olive, Ecru, and Emerald Green, designed to cast a warm, intimate glow across living spaces and bedside tables.\n\nDiscover the lighting collection via the link in our bio.\n\n#NahiaHome #CasaLopez #CeramicLamps #InteriorLighting #ParisianHome #WorldOfInteriors",
+        "ig_caption": "THE LIGHTING EDIT — Sculptural ceramic lighting by Casa López Paris.\n\nHand-thrown earthenware amphora lamp bases in Vert Olive, Ecru, and Emerald Green, designed to cast a warm, intimate glow across living spaces and bedside tables.\n\nDiscover the lighting collection via the link in our bio.\n\n#NahiaHome #CasaLopez #CeramicLamps #InteriorLighting #ParisianHome",
         "tiktok_caption": "THE LIGHTING EDIT · Hand-thrown ceramic amphora lamps by Casa López Paris in Vert Olive, Ecru, and Emerald Green. Explore at nahiahome.com #NahiaHome #InteriorLighting #CasaLopez #ParisianInteriors #QuietLuxury",
         "audio_suggestion": "Bill Evans Trio — Peace Piece (Solo Piano)"
     },
@@ -1104,7 +1104,7 @@ DAYS_SPEC = [
         "edit_title": "The Garment Care Edit",
         "edit_sub": "Steamery · Stockholm",
         "products": ["plancha_cirrus_sand", "plancha_cirrus_charcoal", "quitapelusas_pilo_sand", "cepillo_textil_sand"],
-        "ig_caption": "THE NORDIC WARDROBE — Caring for the textiles you love.\n\nEngineered in Stockholm by Steamery: the Cirrus 3 hybrid iron steamer in Sand and Charcoal, the Pilo 2 fabric shaver for cashmere and wool, and the reusable lint brush.\n\nExplore the complete garment care collection at nahiahome.com.\n\n#NahiaHome #Steamery #ScandinavianDesign #WardrobeCare #SlowFashion #MinimalistHome",
+        "ig_caption": "THE NORDIC WARDROBE — Caring for the textiles you love.\n\nEngineered in Stockholm by Steamery: the Cirrus 3 hybrid iron steamer in Sand and Charcoal, the Pilo 2 fabric shaver for cashmere and wool, and the reusable lint brush.\n\nExplore the complete garment care collection at nahiahome.com.\n\n#NahiaHome #Steamery #ScandinavianDesign #WardrobeCare #MinimalistHome",
         "tiktok_caption": "THE NORDIC WARDROBE · Scandinavian garment care by Steamery Stockholm: the Cirrus 3 iron steamer and Pilo 2 fabric shaver. Shop at nahiahome.com #NahiaHome #Steamery #ScandinavianHome #WardrobeEssentials #QuietLuxury",
         "audio_suggestion": "Ólafur Arnalds — Saman (Ambient Piano)"
     },
@@ -1129,7 +1129,7 @@ DAYS_SPEC = [
         "edit_title": "The Art of Leisure",
         "edit_sub": "Printworks · Stockholm",
         "products": ["juego_cuatro_raya", "ajedrez_printworks", "frescobol_printworks"],
-        "ig_caption": "THE SUNDAY SALON — Classic games reimagined as coffee table objects.\n\nDesigned in Stockholm by Printworks: tactile linen-bound editions of Four in a Row and Classic Chess, alongside the solid wood Beach Club Frescobol set.\n\nDiscover our curated games and gift collection via the link in our bio.\n\n#NahiaHome #Printworks #CoffeeTableGames #SundayLiving #InteriorObjects #GiftEdit",
+        "ig_caption": "THE SUNDAY SALON — Classic games reimagined as coffee table objects.\n\nDesigned in Stockholm by Printworks: tactile linen-bound editions of Four in a Row and Classic Chess, alongside the solid wood Beach Club Frescobol set.\n\nDiscover our curated games and gift collection via the link in our bio.\n\n#NahiaHome #Printworks #CoffeeTableGames #SundayLiving #GiftEdit",
         "tiktok_caption": "THE SUNDAY SALON · Classic games designed to stay on display: Printworks Four in a Row, Classic Chess, and Beach Club Frescobol. Shop at nahiahome.com #NahiaHome #Printworks #CoffeeTableDecor #SundayVibes #GiftIdeas",
         "audio_suggestion": "Yann Tiersen — Comptine d'un autre été (Piano)"
     }
@@ -1143,22 +1143,41 @@ for d in DAYS_SPEC:
     os.makedirs(day_folder, exist_ok=True)
     print(f"=== Generating Day {day_num}: {d['title']} ===")
 
-    cfx, cfy = d.get("cover_focus", (0.5, 0.5))
-    s1 = make_cover_slide(d["cover_bg"], d["edit_number"], d["cover_line1"], cfx, cfy)
-    s1.save(os.path.join(day_folder, "ig_slide_1_cover.jpg"), quality=94)
+    p1 = os.path.join(day_folder, "ig_slide_1_cover.jpg")
+    p2 = os.path.join(day_folder, "ig_slide_2_detail.jpg")
+    p3 = os.path.join(day_folder, "ig_slide_3_story.jpg")
+    p4 = os.path.join(day_folder, "ig_slide_4_shop_edit.jpg")
 
-    fx2, fy2 = d.get("slide2_focus", (0.5, 0.5))
-    s2 = make_framed_editorial_slide(d["slide2_img"], d["slide2_kicker"], d["slide2_head"], fx2, fy2)
-    s2.save(os.path.join(day_folder, "ig_slide_2_detail.jpg"), quality=94)
+    if "--manifest-only" not in os.sys.argv:
+        cfx, cfy = d.get("cover_focus", (0.5, 0.5))
+        s1 = make_cover_slide(d["cover_bg"], d["edit_number"], d["cover_line1"], cfx, cfy)
+        s1.save(p1, quality=94)
 
-    fx3, fy3 = d.get("slide3_focus", (0.5, 0.5))
-    s3 = make_framed_editorial_slide(d["slide3_img"], d["slide3_kicker"], d["slide3_head"], fx3, fy3)
-    s3.save(os.path.join(day_folder, "ig_slide_3_story.jpg"), quality=94)
+        fx2, fy2 = d.get("slide2_focus", (0.5, 0.5))
+        s2 = make_framed_editorial_slide(d["slide2_img"], d["slide2_kicker"], d["slide2_head"], fx2, fy2)
+        s2.save(p2, quality=94)
 
-    s4 = make_shop_the_edit_slide(d["edit_title"], d["edit_sub"], d["products"])
-    s4.save(os.path.join(day_folder, "ig_slide_4_shop_edit.jpg"), quality=94)
+        fx3, fy3 = d.get("slide3_focus", (0.5, 0.5))
+        s3 = make_framed_editorial_slide(d["slide3_img"], d["slide3_kicker"], d["slide3_head"], fx3, fy3)
+        s3.save(p3, quality=94)
+
+        s4 = make_shop_the_edit_slide(d["edit_title"], d["edit_sub"], d["products"])
+        s4.save(p4, quality=94)
 
     ai_video_rel = d.get("ai_video_url", None)
+
+    # Create a single 1-click ZIP bundle containing all 4 slides + caption (+ AI video if present)
+    zip_filename = f"nahia_day_{day_num:02d}_all_slides.zip"
+    zip_full_path = os.path.join(day_folder, zip_filename)
+    with zipfile.ZipFile(zip_full_path, "w", zipfile.ZIP_DEFLATED) as zf:
+        for idx_s, spath in enumerate([p1, p2, p3, p4], 1):
+            if os.path.exists(spath):
+                zf.write(spath, arcname=f"nahia_day_{day_num:02d}_slide_{idx_s}.jpg")
+        zf.writestr(f"nahia_day_{day_num:02d}_caption.txt", d["ig_caption"])
+        if ai_video_rel:
+            v_abs = os.path.join(STUDIO_DIR, ai_video_rel)
+            if os.path.exists(v_abs):
+                zf.write(v_abs, arcname=f"nahia_day_{day_num:02d}_ai_video.mp4")
 
     manifest.append({
         "day": day_num,
@@ -1173,6 +1192,7 @@ for d in DAYS_SPEC:
             f"assets/day_{day_num:02d}/ig_slide_3_story.jpg",
             f"assets/day_{day_num:02d}/ig_slide_4_shop_edit.jpg"
         ],
+        "zip_url": f"assets/day_{day_num:02d}/{zip_filename}",
         "video_url": ai_video_rel,
         "ig_video_url": ai_video_rel,
         "ig_caption": d["ig_caption"],

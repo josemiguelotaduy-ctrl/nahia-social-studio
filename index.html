@@ -887,7 +887,7 @@
             </div>
 
             <div>
-              <label class="field-label">EDITORIAL CAPTION (TIKTOK &amp; INSTAGRAM)</label>
+              <label class="field-label">EDITORIAL CAPTION (MAX 5 HASHTAGS · IG &amp; TIKTOK)</label>
               <textarea id="igCaptionInput" class="caption-box" oninput="syncCaptions()"></textarea>
             </div>
 
@@ -905,13 +905,16 @@
               </button>
             </div>
 
-            <div class="btn-secondary-row">
-              <button class="btn-outline" onclick="copyText('igCaptionInput', 'Caption copiado!')">📋 Copy Caption</button>
-              <button class="btn-outline" onclick="downloadCurrentSlide()">⬇️ Download Slide</button>
-            </div>
-            <div id="igDownloadSecondaryRow" style="margin-top:8px;">
-              <button class="btn-outline" style="width:100%;" onclick="downloadAllSlides()">⬇️ Download All 4 Slides (HD)</button>
+            <div id="igDownloadSecondaryRow" style="margin-top:4px;">
+              <button class="btn-post" style="background:#2C3628;" onclick="downloadAllSlides()">
+                <span>📦 Download All 4 Slides + Caption (1-Click)</span>
+              </button>
               <button id="igReelDownloadBtn" class="btn-outline" style="display:none; width:100%; margin-top:8px;" onclick="downloadIgVideo()">🎵 Download 9:16 AI Video (MP4)</button>
+            </div>
+
+            <div class="btn-secondary-row">
+              <button class="btn-outline" onclick="copyText('igCaptionInput', 'Caption (5 hashtags) copiado!')">📋 Copy Caption</button>
+              <button class="btn-outline" onclick="downloadCurrentSlide()">⬇️ Current Slide Only</button>
             </div>
           </div>
         </div>
@@ -1003,12 +1006,17 @@
         }
       }
       const list = Array.isArray(raw) ? raw : ((raw && raw.posts) || []);
-      posts = list.map(p => ({
-        ...p,
-        ig_slides: (p.ig_slides || []).map(s => `${resolveAsset(s)}?v=${CACHE_VER}`),
-        video_url: p.video_url ? `${resolveAsset(p.video_url)}?v=${CACHE_VER}` : null,
-        ig_video_url: (p.ig_video_url || p.video_url) ? `${resolveAsset(p.ig_video_url || p.video_url)}?v=${CACHE_VER}` : null
-      }));
+      posts = list.map(p => {
+        const dStr = String(p.day).padStart(2, "0");
+        const defaultZip = `assets/day_${dStr}/nahia_day_${dStr}_all_slides.zip`;
+        return {
+          ...p,
+          ig_slides: (p.ig_slides || []).map(s => `${resolveAsset(s)}?v=${CACHE_VER}`),
+          zip_url: `${resolveAsset(p.zip_url || defaultZip)}?v=${CACHE_VER}`,
+          video_url: p.video_url ? `${resolveAsset(p.video_url)}?v=${CACHE_VER}` : null,
+          ig_video_url: (p.ig_video_url || p.video_url) ? `${resolveAsset(p.ig_video_url || p.video_url)}?v=${CACHE_VER}` : null
+        };
+      });
 
       try {
         const statuses = JSON.parse(localStorage.getItem("nahia_published_days") || "{}");
@@ -1077,17 +1085,30 @@
 
     async function downloadAllSlides() {
       const p = posts[currentDayIdx];
-      for (let i = 0; i < p.ig_slides.length; i++) {
-        const src = p.ig_slides[i].split("?")[0];
+      const caption = document.getElementById("igCaptionInput").value;
+      copyToClipboard(caption);
+
+      // 1. Trigger 1-click ZIP bundle containing all 4 HD slides + caption (+ AI video if present)
+      const zipSrc = (p.zip_url || "").split("?")[0];
+      if (zipSrc) {
         const a = document.createElement("a");
-        a.href = src;
-        a.download = `nahia_day_${p.day}_slide_${i + 1}.jpg`;
+        a.href = zipSrc;
+        a.download = `nahia_day_${String(p.day).padStart(2, "0")}_all_slides.zip`;
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
-        await new Promise(r => setTimeout(r, 220));
       }
-      showToast(`Descargadas las 4 slides del Día ${p.day}`);
+
+      // 2. If running on local Studio server, also export all 4 individual JPGs directly into ~/Downloads/Nahia_Day_XX
+      if (!location.hostname.includes("github.io")) {
+        fetch("/api/download-all-slides", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({ day: p.day, caption })
+        }).catch(() => {});
+      }
+
+      showToast(`📦 Descargando pack completo del Día ${p.day} (4 slides HD + caption copiado al portapapeles) en 1 solo clic!`);
     }
 
     function renderCalendarStrip() {
