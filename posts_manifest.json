@@ -62,8 +62,8 @@
       "assets/day_02/ig_slide_3_story.jpg",
       "assets/day_02/ig_slide_4_shop_edit.jpg"
     ],
-    "video_url": null,
-    "ig_video_url": null,
+    "video_url": "assets/day_02/tiktok_reel_day_02.mp4",
+    "ig_video_url": "assets/day_02/tiktok_reel_day_02.mp4",
     "ig_caption": "THE MEDITERRANEAN EDIT — Materiality and southern light.\n\nA timeless table lives in the dialogue between textures: unbleached linen, organic Portuguese stoneware from Costa Nova, and mouth-blown green ribbed glass by Côté Table Paris.\n\nDiscover the complete table edit through the product tags and the link in our bio.\n\n#NahiaHome #CostaNova #CoteTable #Tableware #SlowLiving #MediterraneanHome",
     "tiktok_caption": "THE MEDITERRANEAN EDIT · Layering Portuguese Pearl stoneware, raw linen, and Parisian ribbed glass for an effortless Mediterranean table. Explore the edit at nahiahome.com #NahiaHome #TableScape #InteriorDesign #Hosting #EuropeanHome",
     "audio_suggestion": "Stan Getz & João Gilberto — Corcovado (Instrumental)",
@@ -155,8 +155,8 @@
       "assets/day_04/ig_slide_3_story.jpg",
       "assets/day_04/ig_slide_4_shop_edit.jpg"
     ],
-    "video_url": "assets/day_04/tiktok_reel_day_04.mp4",
-    "ig_video_url": "assets/day_04/tiktok_reel_day_04.mp4",
+    "video_url": null,
+    "ig_video_url": null,
     "ig_caption": "THE LIVING EDIT — The art of styling quiet corners.\n\nLarge-format illustrated monographs including Slim Aarons’ 'La Dolce Vita' and Taschen’s 'The Gourmand’s Lemon', paired with botanical linen stationery and Costa Nova stoneware.\n\nDiscover our curated library and home objects at nahiahome.com.\n\n#NahiaHome #CoffeeTableBooks #SlimAarons #InteriorStyling #ArchitecturalDigest #HomeEdit",
     "tiktok_caption": "THE LIVING EDIT · Styling a travertine side table with large-format Slim Aarons photography, Taschen monographs, and botanical linen stationery. Shop the edit at nahiahome.com #NahiaHome #CoffeeTableBooks #SlimAarons #InteriorStyling #HomeDecor",
     "audio_suggestion": "Erik Satie — Gymnopédie No. 1 (Warm Vinyl)",
@@ -297,8 +297,8 @@
       "assets/day_07/ig_slide_3_story.jpg",
       "assets/day_07/ig_slide_4_shop_edit.jpg"
     ],
-    "video_url": "assets/day_07/tiktok_reel_day_07.mp4",
-    "ig_video_url": "assets/day_07/tiktok_reel_day_07.mp4",
+    "video_url": null,
+    "ig_video_url": null,
     "ig_caption": "LE DIMANCHE MATIN — Unrushed Sunday mornings.\n\nThe Pearl infuser teapot, creamer, and scalloped bowl by Costa Nova on natural marble, paired with Côté Table’s beaded Perloa glass cup and saucer.\n\nDiscover this week’s most loved pieces via the link in our bio.\n\n#NahiaHome #SundayMorning #SlowLiving #CostaNovaPearl #ArtDeVivre #MorningRitual",
     "tiktok_caption": "LE DIMANCHE MATIN · Slow Sunday morning rituals with Portuguese Pearl stoneware and sculpted French glass. Discover the collection at nahiahome.com #NahiaHome #SundayMorning #SlowLiving #Ceramics #Tableware",
     "audio_suggestion": "Claude Debussy — Clair de Lune (Soft Morning Piano)",
@@ -330,6 +330,328 @@
         "material_note": "Beaded Rim Stoneware · 27 cm",
         "handle": "/products/ensaladera-costa-nova-pearl-27cm",
         "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/ensaladera-costa-nova-pearl-27cm/primary.jpg"
+      }
+    ],
+    "status": "READY TO POST"
+  },
+  {
+    "day": 8,
+    "date": "2026-11-09",
+    "weekday": "Monday · Nov 9",
+    "edit_number": "THE PARISIAN SALON",
+    "title": "Casa López Hand-Painted Ceramics",
+    "pillar": "Iconic Objects & Provenance",
+    "ig_slides": [
+      "assets/day_08/ig_slide_1_cover.jpg",
+      "assets/day_08/ig_slide_2_detail.jpg",
+      "assets/day_08/ig_slide_3_story.jpg",
+      "assets/day_08/ig_slide_4_shop_edit.jpg"
+    ],
+    "video_url": null,
+    "ig_video_url": null,
+    "ig_caption": "THE PARISIAN SALON — Hand-painted ceramics by Casa López Paris.\n\nFrom the Oiseaux serving pitcher to the Blue Flower and Wish Me Luck ceramic ice buckets—equally at home holding chilled bottles or fresh market stems.\n\nExplore the Casa López collection via the product tags and the link in our bio.\n\n#NahiaHome #CasaLopez #ParisianInteriors #HandPaintedCeramics #ArtDeLaTable #QuietLuxury",
+    "tiktok_caption": "THE PARISIAN SALON · Hand-painted earthenware pitchers and ceramic ice buckets by Casa López Paris. Discover the collection at nahiahome.com #NahiaHome #CasaLopez #ParisianStyle #Ceramics #InteriorStyling",
+    "audio_suggestion": "Charles Trenet — La Mer (Acoustic Instrumental)",
+    "products": [
+      {
+        "title": "Oiseaux Ceramic Pitcher",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Hand-Painted Earthenware",
+        "handle": "/products/jarra-de-servicio-oiseaux-casa-lopez-paris",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/jarra-de-servicio-oiseaux-casa-lopez-paris/primary.jpg"
+      },
+      {
+        "title": "Blue Flower Ceramic Ice Bucket",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Hand-Painted Ceramic & Crystal Finial",
+        "handle": "/products/hielera-de-ceramica-blue-flower-casa-lopez-paris",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/hielera-de-ceramica-blue-flower-casa-lopez-paris/primary.jpg"
+      },
+      {
+        "title": "Wish Me Luck Ceramic Ice Bucket",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Glazed Botanical Ceramic",
+        "handle": "/products/hielera-de-ceramica-wish-me-luck-casa-lopez-paris",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/hielera-de-ceramica-wish-me-luck-casa-lopez-paris/primary.jpg"
+      }
+    ],
+    "status": "READY TO POST"
+  },
+  {
+    "day": 9,
+    "date": "2026-11-10",
+    "weekday": "Tuesday · Nov 10",
+    "edit_number": "THE TEA EDIT",
+    "title": "Royal Albert Fine Bone China",
+    "pillar": "The Art of Hosting",
+    "ig_slides": [
+      "assets/day_09/ig_slide_1_cover.jpg",
+      "assets/day_09/ig_slide_2_detail.jpg",
+      "assets/day_09/ig_slide_3_story.jpg",
+      "assets/day_09/ig_slide_4_shop_edit.jpg"
+    ],
+    "video_url": null,
+    "ig_video_url": null,
+    "ig_caption": "THE TEA EDIT — Afternoon tea in full bloom.\n\nDelicate peony illustrations and 22-carat gold accents from the Royal Albert × Miranda Kerr Friendship collection, alongside the iconic Old Country Roses bone china tea service.\n\nDiscover the complete afternoon tea edit via the link in our bio.\n\n#NahiaHome #RoyalAlbert #AfternoonTea #FineBoneChina #TeaRitual #TableStyling",
+    "tiktok_caption": "THE TEA EDIT · Fine English bone china by Royal Albert: peony teacups, two-tier cake stands, and 22-carat gold rims. Explore at nahiahome.com #NahiaHome #RoyalAlbert #AfternoonTea #Tableware #EnglishHeritage",
+    "audio_suggestion": "Max Richter — On the Nature of Daylight (Strings)",
+    "products": [
+      {
+        "title": "Friendship Peony Teacup & Saucer",
+        "brand": "ROYAL ALBERT · ENGLAND",
+        "material_note": "Fine Bone China & 22K Gold",
+        "handle": "/products/taza-de-te-c-plato-royal-albert-x-miranda-kerr-friendship",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/taza-de-te-c-plato-royal-albert-x-miranda-kerr-friendship/primary.jpg"
+      },
+      {
+        "title": "Friendship Two-Tier Cake Stand",
+        "brand": "ROYAL ALBERT · ENGLAND",
+        "material_note": "Fine Bone China & Brass Handle",
+        "handle": "/products/bandeja-para-reposteria-royal-albert-miranda-kerr-friendship",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/bandeja-para-reposteria-royal-albert-miranda-kerr-friendship/primary.jpg"
+      },
+      {
+        "title": "Old Country Roses Tea Service",
+        "brand": "ROYAL ALBERT · ENGLAND 1904",
+        "material_note": "Heritage Bone China & Gold Rim",
+        "handle": "/products/servidor-de-te-royal-albert-old-country-roses",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/servidor-de-te-royal-albert-old-country-roses/primary.jpg"
+      }
+    ],
+    "status": "READY TO POST"
+  },
+  {
+    "day": 10,
+    "date": "2026-11-11",
+    "weekday": "Wednesday · Nov 11",
+    "edit_number": "THE SOUND EDIT",
+    "title": "Marshall Audio & Jazz Culture",
+    "pillar": "Curated Edits & Books",
+    "ig_slides": [
+      "assets/day_10/ig_slide_1_cover.jpg",
+      "assets/day_10/ig_slide_2_detail.jpg",
+      "assets/day_10/ig_slide_3_story.jpg",
+      "assets/day_10/ig_slide_4_shop_edit.jpg"
+    ],
+    "video_url": null,
+    "ig_video_url": null,
+    "ig_caption": "THE SOUND EDIT — Warm acoustics and visual rhythm.\n\nMarshall’s portable Middleton II in Cream and Emberton III in Black & Brass, paired with 'Jazz Kissa'—an intimate portrait of Japan’s hi-fi listening bars—and Taschen’s 'Jazz Covers' anthology.\n\nExplore the sound and book collection at nahiahome.com.\n\n#NahiaHome #Marshall #JazzKissa #ListeningRoom #VinylCulture #InteriorDesign",
+    "tiktok_caption": "THE SOUND EDIT · Creating the ultimate listening corner with Marshall Cream & Brass audio and our curated jazz monographs. Discover at nahiahome.com #NahiaHome #MarshallSpeaker #JazzKissa #ListeningRoom #HomeDesign",
+    "audio_suggestion": "Miles Davis — Flamenco Sketches (Kind of Blue Vinyl)",
+    "products": [
+      {
+        "title": "Middleton II Portable Speaker",
+        "brand": "MARSHALL · SOUND ARCHIVE",
+        "material_note": "Cream Textured Vinyl & Brass",
+        "handle": "/products/altavoz-portatil-middleton-ii-cream-marshall",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/altavoz-portatil-middleton-ii-cream-marshall/primary.jpg"
+      },
+      {
+        "title": "Emberton III Portable Speaker",
+        "brand": "MARSHALL · SOUND ARCHIVE",
+        "material_note": "Black & Brass · 32h Playtime",
+        "handle": "/products/altavoz-portatil-emberton-iii-black-brass-marshall",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/altavoz-portatil-emberton-iii-black-brass-marshall/primary.jpg"
+      },
+      {
+        "title": "Jazz Kissa — Listening Culture",
+        "brand": "CURATED EDITIONS · MONOGRAPH",
+        "material_note": "Japanese Hi-Fi Audio Spaces",
+        "handle": "/products/jazz-kissa-the-soul-of-japanese-listening-culture",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/jazz-kissa-the-soul-of-japanese-listening-culture/primary.jpg"
+      },
+      {
+        "title": "Jazz Covers — Collector’s Edition",
+        "brand": "TASCHEN · MUSIC ARCHIVE",
+        "material_note": "Illustrated Vinyl Anthology",
+        "handle": "/products/joaquim-paulo-jazz-covers",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/joaquim-paulo-jazz-covers/primary.jpg"
+      }
+    ],
+    "status": "READY TO POST"
+  },
+  {
+    "day": 11,
+    "date": "2026-11-12",
+    "weekday": "Thursday · Nov 12",
+    "edit_number": "THE BOTANICAL TABLE",
+    "title": "Costa Nova Riviera & Sabre Bamboo",
+    "pillar": "The Art of Hosting",
+    "ig_slides": [
+      "assets/day_11/ig_slide_1_cover.jpg",
+      "assets/day_11/ig_slide_2_detail.jpg",
+      "assets/day_11/ig_slide_3_story.jpg",
+      "assets/day_11/ig_slide_4_shop_edit.jpg"
+    ],
+    "video_url": null,
+    "ig_video_url": null,
+    "ig_caption": "THE BOTANICAL TABLE — Designed by Parisian florist Christian Tortu for Costa Nova.\n\nSculpted Riviera botanical leaf plates layered over white Pearl stoneware, paired with Sabre Paris natural bamboo cutlery and Côté Table’s beaded Perloa glass bowl.\n\nShop the complete table setting through the product tags and the link in our bio.\n\n#NahiaHome #CostaNovaRiviera #SabreParis #CoteTable #TableScape #BotanicalTable",
+    "tiktok_caption": "THE BOTANICAL TABLE · Layering Christian Tortu leaf ceramics, Sabre Paris bamboo cutlery, and beaded French glass. Shop the table at nahiahome.com #NahiaHome #TableStyling #SabreParis #CostaNova #Hosting",
+    "audio_suggestion": "Antônio Carlos Jobim — Wave (Instrumental Guitar)",
+    "products": [
+      {
+        "title": "Riviera Botanical Leaf Plate",
+        "brand": "COSTA NOVA · PORTUGAL",
+        "material_note": "Christian Tortu Glazed Stoneware",
+        "handle": "/products/plato-llano-postre-costa-nova-riviera-22cm",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/plato-llano-postre-costa-nova-riviera-22cm/primary.jpg"
+      },
+      {
+        "title": "Pearl Stoneware Plate",
+        "brand": "COSTA NOVA · PORTUGAL",
+        "material_note": "Fine Portuguese Stoneware",
+        "handle": "/products/bowl-perla",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/work/video_assets/plato_clean.png"
+      },
+      {
+        "title": "Panda Natural Bamboo Table Fork",
+        "brand": "SABRE · PARIS",
+        "material_note": "Natural Bamboo Root & Steel",
+        "handle": "/products/tenedor-de-mesa-bambu",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/tenedor-de-mesa-bambu/primary.jpg"
+      },
+      {
+        "title": "Perloa Beaded Glass Bowl",
+        "brand": "CÔTÉ TABLE · PARIS",
+        "material_note": "Sculpted Beaded Rim · 21 cm",
+        "handle": "/products/ensaladera-perloa-21-cm-cote-table",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/ensaladera-perloa-21-cm-cote-table/primary.jpg"
+      }
+    ],
+    "status": "READY TO POST"
+  },
+  {
+    "day": 12,
+    "date": "2026-11-13",
+    "weekday": "Friday · Nov 13",
+    "edit_number": "THE LIGHTING EDIT",
+    "title": "Casa López Ceramic Amphora Lamps",
+    "pillar": "Iconic Objects & Provenance",
+    "ig_slides": [
+      "assets/day_12/ig_slide_1_cover.jpg",
+      "assets/day_12/ig_slide_2_detail.jpg",
+      "assets/day_12/ig_slide_3_story.jpg",
+      "assets/day_12/ig_slide_4_shop_edit.jpg"
+    ],
+    "video_url": null,
+    "ig_video_url": null,
+    "ig_caption": "THE LIGHTING EDIT — Sculptural ceramic lighting by Casa López Paris.\n\nHand-thrown earthenware amphora lamp bases in Vert Olive, Ecru, and Emerald Green, designed to cast a warm, intimate glow across living spaces and bedside tables.\n\nDiscover the lighting collection via the link in our bio.\n\n#NahiaHome #CasaLopez #CeramicLamps #InteriorLighting #ParisianHome #WorldOfInteriors",
+    "tiktok_caption": "THE LIGHTING EDIT · Hand-thrown ceramic amphora lamps by Casa López Paris in Vert Olive, Ecru, and Emerald Green. Explore at nahiahome.com #NahiaHome #InteriorLighting #CasaLopez #ParisianInteriors #QuietLuxury",
+    "audio_suggestion": "Bill Evans Trio — Peace Piece (Solo Piano)",
+    "products": [
+      {
+        "title": "Amphora Ceramic Lamp · Vert Olive",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Glazed Earthenware Base",
+        "handle": "/products/pie-de-lampara-vert-olive-casa-lopez-paris",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/pie-de-lampara-vert-olive-casa-lopez-paris/primary.jpg"
+      },
+      {
+        "title": "Amphora Ceramic Lamp · Ecru",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Hand-Thrown Ceramic Base",
+        "handle": "/products/pie-de-lampara-ecru-casa-lopez-paris",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/pie-de-lampara-ecru-casa-lopez-paris/primary.jpg"
+      },
+      {
+        "title": "Amphora Ceramic Lamp · Green",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Emerald Glazed Ceramic Base",
+        "handle": "/products/pie-de-lampara-green-casa-lopez-paris",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/pie-de-lampara-green-casa-lopez-paris/primary.jpg"
+      }
+    ],
+    "status": "READY TO POST"
+  },
+  {
+    "day": 13,
+    "date": "2026-11-14",
+    "weekday": "Saturday · Nov 14",
+    "edit_number": "THE NORDIC WARDROBE",
+    "title": "Steamery Stockholm Garment Care",
+    "pillar": "Slow Living Rituals",
+    "ig_slides": [
+      "assets/day_13/ig_slide_1_cover.jpg",
+      "assets/day_13/ig_slide_2_detail.jpg",
+      "assets/day_13/ig_slide_3_story.jpg",
+      "assets/day_13/ig_slide_4_shop_edit.jpg"
+    ],
+    "video_url": null,
+    "ig_video_url": null,
+    "ig_caption": "THE NORDIC WARDROBE — Caring for the textiles you love.\n\nEngineered in Stockholm by Steamery: the Cirrus 3 hybrid iron steamer in Sand and Charcoal, the Pilo 2 fabric shaver for cashmere and wool, and the reusable lint brush.\n\nExplore the complete garment care collection at nahiahome.com.\n\n#NahiaHome #Steamery #ScandinavianDesign #WardrobeCare #SlowFashion #MinimalistHome",
+    "tiktok_caption": "THE NORDIC WARDROBE · Scandinavian garment care by Steamery Stockholm: the Cirrus 3 iron steamer and Pilo 2 fabric shaver. Shop at nahiahome.com #NahiaHome #Steamery #ScandinavianHome #WardrobeEssentials #QuietLuxury",
+    "audio_suggestion": "Ólafur Arnalds — Saman (Ambient Piano)",
+    "products": [
+      {
+        "title": "Cirrus 3 Iron Steamer · Sand",
+        "brand": "STEAMERY · STOCKHOLM",
+        "material_note": "Hybrid Garment Steamer & Iron",
+        "handle": "/products/plancha-cirrus-3-iron-sand-steamery",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/plancha-cirrus-3-iron-sand-steamery/primary.jpg"
+      },
+      {
+        "title": "Cirrus 3 Iron Steamer · Charcoal",
+        "brand": "STEAMERY · STOCKHOLM",
+        "material_note": "Hybrid Garment Steamer & Iron",
+        "handle": "/products/plancha-cirrus-3-iron-charcoal-steamery",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/plancha-cirrus-3-iron-charcoal-steamery/primary.jpg"
+      },
+      {
+        "title": "Pilo 2 Fabric Shaver · Sand",
+        "brand": "STEAMERY · STOCKHOLM",
+        "material_note": "Precision Knitwear Care",
+        "handle": "/products/quitapelusas-electrico-pilo-2-sand-steamery",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/quitapelusas-electrico-pilo-2-sand-steamery/primary.jpg"
+      },
+      {
+        "title": "Reusable Lint Brush · Sand",
+        "brand": "STEAMERY · STOCKHOLM",
+        "material_note": "Recycled SIS & Polyester Weave",
+        "handle": "/products/cepillo-de-cuidado-textil-sand-steamery",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/cepillo-de-cuidado-textil-sand-steamery/primary.jpg"
+      }
+    ],
+    "status": "READY TO POST"
+  },
+  {
+    "day": 14,
+    "date": "2026-11-15",
+    "weekday": "Sunday · Nov 15",
+    "edit_number": "THE SUNDAY SALON",
+    "title": "Printworks Coffee Table Games",
+    "pillar": "Slow Sunday Living",
+    "ig_slides": [
+      "assets/day_14/ig_slide_1_cover.jpg",
+      "assets/day_14/ig_slide_2_detail.jpg",
+      "assets/day_14/ig_slide_3_story.jpg",
+      "assets/day_14/ig_slide_4_shop_edit.jpg"
+    ],
+    "video_url": null,
+    "ig_video_url": null,
+    "ig_caption": "THE SUNDAY SALON — Classic games reimagined as coffee table objects.\n\nDesigned in Stockholm by Printworks: tactile linen-bound editions of Four in a Row and Classic Chess, alongside the solid wood Beach Club Frescobol set.\n\nDiscover our curated games and gift collection via the link in our bio.\n\n#NahiaHome #Printworks #CoffeeTableGames #SundayLiving #InteriorObjects #GiftEdit",
+    "tiktok_caption": "THE SUNDAY SALON · Classic games designed to stay on display: Printworks Four in a Row, Classic Chess, and Beach Club Frescobol. Shop at nahiahome.com #NahiaHome #Printworks #CoffeeTableDecor #SundayVibes #GiftIdeas",
+    "audio_suggestion": "Yann Tiersen — Comptine d'un autre été (Piano)",
+    "products": [
+      {
+        "title": "Four in a Row — Coffee Table Edition",
+        "brand": "PRINTWORKS · STOCKHOLM",
+        "material_note": "Lacquered Wood & Linen Box",
+        "handle": "/products/juego-cuatro-en-raya-printworks",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/juego-cuatro-en-raya-printworks/primary.jpg"
+      },
+      {
+        "title": "Classic Chess — Coffee Table Game",
+        "brand": "PRINTWORKS · STOCKHOLM",
+        "material_note": "Sculpted Wooden Pieces",
+        "handle": "/products/ajedrez-clasico",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/ajedrez-clasico/primary.jpg"
+      },
+      {
+        "title": "Beach Club Frescobol Set",
+        "brand": "PRINTWORKS · STOCKHOLM",
+        "material_note": "Solid Wood & Neoprene Grip",
+        "handle": "/products/juego-de-raquetas-frescobol-printworks",
+        "local": "/Users/josemiguellavao/Desktop/NAHIA HOME/scratch/batch_standardization/juego-de-raquetas-frescobol-printworks/primary.jpg"
       }
     ],
     "status": "READY TO POST"
