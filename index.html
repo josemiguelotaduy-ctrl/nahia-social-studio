@@ -879,11 +879,14 @@
             </div>
 
             <div>
-              <label class="field-label">EMBEDDED STEREO SOUNDTRACK + ASMR AUDIO</label>
-              <div style="display:flex; gap:8px; align-items:center;">
-                <div id="ttAudioBox" style="flex:1; background:#FFF; border:1px solid var(--border); padding:10px 12px; border-radius:8px; font-size:12.5px; font-weight:500;"></div>
-                <button id="soundToggleBtn" class="btn-outline" style="display:none; white-space:nowrap; font-weight:600; background:#2C3628; color:#FAF7F2; border-color:#2C3628;" onclick="togglePreviewAudio()">🔊 Play with Music</button>
+              <label id="audioSectionLabel" class="field-label">VERIFIED INSTAGRAM CAROUSEL MUSIC (1-CLICK COPY FOR IG SEARCH)</label>
+              <div id="videoAudioRow" style="display:none; gap:8px; align-items:center; margin-bottom:8px;">
+                <div style="flex:1; background:#EBF3ED; border:1px solid #B7D3C0; color:#2F5D41; padding:9px 12px; border-radius:8px; font-size:12px; font-weight:600;">
+                  ✓ Original Sound Included in Video (Upload with Original Audio)
+                </div>
+                <button id="soundToggleBtn" class="btn-outline" style="white-space:nowrap; font-weight:600; background:#2C3628; color:#FAF7F2; border-color:#2C3628;" onclick="togglePreviewAudio()">🔊 Play with Music</button>
               </div>
+              <div id="ttAudioBox" class="products-mini-list"></div>
             </div>
 
             <div>
@@ -1155,7 +1158,24 @@
       if (ttCap) ttCap.value = p.tiktok_caption;
 
       const ttAudio = document.getElementById('ttAudioBox');
-      if (ttAudio) ttAudio.textContent = '♪ ' + p.audio_suggestion;
+      if (ttAudio) {
+        const opts = (p.audio_options && p.audio_options.length)
+          ? p.audio_options
+          : [{ title: p.audio_suggestion, artist: "", search: p.ig_search_query || p.audio_suggestion, tag: "100% IG Available" }];
+        ttAudio.innerHTML = opts.map((opt, i) => {
+          const label = opt.artist ? `${opt.title} — ${opt.artist}` : opt.title;
+          const searchStr = (opt.search || label).replace(/'/g, "\\'");
+          return `
+            <div class="prod-row" style="gap:10px;">
+              <div style="display:flex; flex-direction:column; gap:2px;">
+                <span style="font-weight:600; font-size:12.5px; color:var(--ink);">♪ ${label}</span>
+                <span style="font-size:10.5px; color:var(--muted);">${i === 0 ? '★ Primary · ' : 'Backup ' + i + ' · '}${opt.tag || 'Verified on Instagram'} · Search: <b>"${opt.search || label}"</b></span>
+              </div>
+              <button class="btn-outline" style="padding:6px 10px; font-size:10.5px; white-space:nowrap;" onclick="copySongSearch('${searchStr}')">📋 Copy Song</button>
+            </div>
+          `;
+        }).join('');
+      }
 
       const ttSound = document.getElementById('ttSoundLabel');
       if (ttSound) ttSound.textContent = p.audio_suggestion;
@@ -1195,6 +1215,9 @@
 
       const soundBtn = document.getElementById('soundToggleBtn');
       if (soundBtn) soundBtn.style.display = hasVideo ? 'inline-block' : 'none';
+
+      const videoAudioRow = document.getElementById('videoAudioRow');
+      if (videoAudioRow) videoAudioRow.style.display = hasVideo ? 'flex' : 'none';
 
       const igVid = document.getElementById('igReelVideo');
       if (igVid) {
@@ -1285,6 +1308,11 @@
       } else {
         fallbackCopy(text);
       }
+    }
+
+    function copySongSearch(searchQuery) {
+      copyToClipboard(searchQuery);
+      showToast(`🎵 Copiado para buscar en Instagram Music: "${searchQuery}"`);
     }
 
     function fallbackCopy(text) {
