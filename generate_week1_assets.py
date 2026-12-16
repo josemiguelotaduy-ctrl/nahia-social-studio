@@ -348,6 +348,168 @@ PRODUCTS = {
         "material_note": "Solid Wood & Neoprene Grip",
         "handle": "/products/juego-de-raquetas-frescobol-printworks",
         "local": os.path.join(STD_DIR, "juego-de-raquetas-frescobol-printworks/primary.jpg")
+    },
+    # --- WEEK 3 PRODUCTS (DAYS 15–21) ---
+    "copa_cadette": {
+        "title": '"Cadette" Fluted Ice Cream Coupe',
+        "brand": "LA ROCHÈRE · FRANCE 1475",
+        "material_note": "Pressed French Crystal · 30 cl",
+        "handle": "/products/copa-de-helado-cadette-la-rochere",
+        "local": os.path.join(STD_DIR, "copa-de-helado-cadette-la-rochere/primary.jpg")
+    },
+    "copa_antillaise": {
+        "title": '"Antillaise" Fluted Goblet',
+        "brand": "LA ROCHÈRE · FRANCE 1475",
+        "material_note": "Pressed French Crystal · 29 cl",
+        "handle": "/products/copa-antillaise-29-cl-la-rochere",
+        "local": os.path.join(STD_DIR, "copa-antillaise-29-cl-la-rochere/primary.jpg")
+    },
+    "servidor_tartas_bambu": {
+        "title": "Panda Bamboo Cake Server",
+        "brand": "SABRE · PARIS",
+        "material_note": "Natural Bamboo Root & Steel",
+        "handle": "/products/servidor-de-tartas-panda-bamboo-sabre-paris",
+        "local": os.path.join(STD_DIR, "servidor-de-tartas-panda-bamboo-sabre-paris/primary.jpg")
+    },
+    "cuchillo_tarta_bambu": {
+        "title": "Panda Bamboo Cake Knife",
+        "brand": "SABRE · PARIS",
+        "material_note": "Natural Bamboo Root & Steel",
+        "handle": "/products/cuchillo-de-tarta-panda-bamboo-sabre-paris",
+        "local": os.path.join(STD_DIR, "cuchillo-de-tarta-panda-bamboo-sabre-paris/primary.jpg")
+    },
+    "plato_llano_oiseaux": {
+        "title": "Oiseaux Hand-Painted Dinner Plate",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Glazed Artisan Earthenware",
+        "handle": "/products/plato-llano-oiseaux-casa-lopez-paris",
+        "local": os.path.join(STD_DIR, "plato-llano-oiseaux-casa-lopez-paris/primary.jpg")
+    },
+    "mantel_majorque_yellow": {
+        "title": "Majorque Linen Placemat · Yellow",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Embroidered Pure Linen",
+        "handle": "/products/mantel-individual-lino-majorque-yellow-casa-lopez-paris",
+        "local": os.path.join(STD_DIR, "mantel-individual-lino-majorque-yellow-casa-lopez-paris/primary.jpg")
+    },
+    "servilleta_arcos": {
+        "title": "Arcos Embroidered Linen Napkin",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Botanical Stitched Linen",
+        "handle": "/products/servilleta-lino-arcos-casa-lopez-paris",
+        "local": os.path.join(STD_DIR, "servilleta-lino-arcos-casa-lopez-paris/primary.jpg")
+    },
+    "caja_sting_mojoo": {
+        "title": "Sting Watch & Jewellery Box",
+        "brand": "MOJOO · DENMARK",
+        "material_note": "Shagreen Texture & Glass Lid",
+        "handle": "/products/caja-para-relojes-y-joyas-sting-mojoo",
+        "local": os.path.join(STD_DIR, "caja-para-relojes-y-joyas-sting-mojoo/primary.jpg")
+    },
+    "bandeja_lux_latte": {
+        "title": "Lux Lacquered Tray · Latte",
+        "brand": "MOJOO · DENMARK",
+        "material_note": "Hand-Finished High-Gloss Lacquer",
+        "handle": "/products/bandeja-lacada-lux-latte-mojoo",
+        "local": os.path.join(STD_DIR, "bandeja-lacada-lux-latte-mojoo/primary.jpg")
+    },
+    "bandeja_lux_indigo": {
+        "title": "Lux Lacquered Tray · Indigo",
+        "brand": "MOJOO · DENMARK",
+        "material_note": "Hand-Finished High-Gloss Lacquer",
+        "handle": "/products/bandeja-lacada-lux-indigo-mojoo",
+        "local": os.path.join(STD_DIR, "bandeja-lacada-lux-indigo-mojoo/primary.jpg")
+    },
+    "tetera_plint_crema": {
+        "title": "Artisan Ceramic Teapot · Cream",
+        "brand": "PLINT · DENMARK",
+        "material_note": "Glazed Stoneware & Infuser · 1.5 L",
+        "handle": "/products/tetera-artesanal-crema-1-5l",
+        "local": os.path.join(STD_DIR, "tetera-artesanal-crema-1-5l/primary.jpg")
+    },
+    "panera_plint_crema": {
+        "title": "Enamel Bread Box · Cream",
+        "brand": "PLINT · DENMARK",
+        "material_note": "Powder-Coated Steel · 34 cm",
+        "handle": "/products/panera-color-crema-34cm",
+        "local": os.path.join(STD_DIR, "panera-color-crema-34cm/primary.jpg")
+    },
+    "tetera_plint_leaf": {
+        "title": "Artisan Ceramic Teapot · Leaf",
+        "brand": "PLINT · DENMARK",
+        "material_note": "Sage Stoneware & Infuser · 1.5 L",
+        "handle": "/products/tetera-artesanal-leaf-1-5l",
+        "local": os.path.join(STD_DIR, "tetera-artesanal-leaf-1-5l/primary.jpg")
+    },
+    "kit_mariscos_printworks": {
+        "title": "Seafood Lovers Essential Toolkit",
+        "brand": "PRINTWORKS · STOCKHOLM",
+        "material_note": "Linen-Bound Box & Steel Tools",
+        "handle": "/products/kit-esencial-para-amantes-de-mariscos",
+        "local": os.path.join(STD_DIR, "kit-esencial-para-amantes-de-mariscos/primary.jpg")
+    },
+    "domino_printworks": {
+        "title": "Classic Domino — Coffee Table Game",
+        "brand": "PRINTWORKS · STOCKHOLM",
+        "material_note": "Linen Box & Lacquered Tiles",
+        "handle": "/products/juego-de-domino-printworks",
+        "local": os.path.join(STD_DIR, "juego-de-domino-printworks/primary.jpg")
+    },
+    "album_printworks": {
+        "title": "Linen Coffee Table Photo Album",
+        "brand": "PRINTWORKS · STOCKHOLM",
+        "material_note": "Gold-Foil Cloth Hardcover",
+        "handle": "/products/album-de-fotografia",
+        "local": os.path.join(STD_DIR, "album-de-fotografia/primary.jpg")
+    },
+    "manguera_greige_livlig": {
+        "title": "Gentle Greige Garden Hose",
+        "brand": "LIVLIG · GARDEN ARCHITECTURE",
+        "material_note": "UV-Resistant Matte Weave · 20M",
+        "handle": "/products/manguera-de-jardin-gentle-greige-20m-livlig",
+        "local": os.path.join(STD_DIR, "manguera-de-jardin-gentle-greige-20m-livlig/primary.jpg")
+    },
+    "soporte_greige_livlig": {
+        "title": "Gentle Greige Wall Hose Holder",
+        "brand": "LIVLIG · GARDEN ARCHITECTURE",
+        "material_note": "Powder-Coated Architectural Steel",
+        "handle": "/products/soporte-de-manguera-gentle-greige-livlig",
+        "local": os.path.join(STD_DIR, "soporte-de-manguera-gentle-greige-livlig/primary.jpg")
+    },
+    "conexion_laton_livlig": {
+        "title": "Solid Brass Hose Connector Set",
+        "brand": "LIVLIG · GARDEN ARCHITECTURE",
+        "material_note": "Machined Unlacquered Brass",
+        "handle": "/products/conjunto-de-conexion-de-manguera-de-laton-livlig",
+        "local": os.path.join(STD_DIR, "conjunto-de-conexion-de-manguera-de-laton-livlig/primary.jpg")
+    },
+    "boquilla_laton_livlig": {
+        "title": "Solid Brass Spray Nozzle Set",
+        "brand": "LIVLIG · GARDEN ARCHITECTURE",
+        "material_note": "Precision Brass Watering Hardware",
+        "handle": "/products/set-de-riego-con-boquilla-de-laton-livlig",
+        "local": os.path.join(STD_DIR, "set-de-riego-con-boquilla-de-laton-livlig/primary.jpg")
+    },
+    "bolso_bon_voyage": {
+        "title": "Bon Voyage Embroidered Tote",
+        "brand": "CASA LÓPEZ · PARIS",
+        "material_note": "Heavy Cotton Canvas & Webbing",
+        "handle": "/products/bolso-bon-voyage-casa-lopez-paris",
+        "local": os.path.join(STD_DIR, "bolso-bon-voyage-casa-lopez-paris/primary.jpg")
+    },
+    "planificador_toasty_lilac": {
+        "title": "Button Planner · Toasty Lilac",
+        "brand": "TINNE+MIA · NETHERLANDS",
+        "material_note": "Woven Linen Cover & Elastic Button",
+        "handle": "/products/planificador-con-boton-2026-toasty-lilac-tinne-mia",
+        "local": os.path.join(STD_DIR, "planificador-con-boton-2026-toasty-lilac-tinne-mia/primary.jpg")
+    },
+    "cuadernos_rose_grid": {
+        "title": "Rose Grid & Ginger Notebook Set",
+        "brand": "TINNE+MIA · NETHERLANDS",
+        "material_note": "Tactile Printed Paper Duo",
+        "handle": "/products/set-de-cuadernos-rose-grid-y-ginger-blossom",
+        "local": os.path.join(STD_DIR, "set-de-cuadernos-rose-grid-y-ginger-blossom/primary.jpg")
     }
 }
 
@@ -434,6 +596,12 @@ def draw_centered_text(draw, center_x, y, text, font, fill=(250, 247, 242)):
     w = draw.textlength(text, font=font)
     draw.text((center_x - w / 2, y), text, font=font, fill=fill)
 
+def load_rgb(img_or_path):
+    """Lazily opens an image path as RGB or returns an already-opened PIL Image."""
+    if isinstance(img_or_path, Image.Image):
+        return img_or_path.convert("RGB")
+    return Image.open(img_or_path).convert("RGB")
+
 def make_cover_slide(bg_img, issue_label, title_line1, focus_x=0.5, focus_y=0.5):
     """
     Cover slide (Slide 1):
@@ -441,6 +609,7 @@ def make_cover_slide(bg_img, issue_label, title_line1, focus_x=0.5, focus_y=0.5)
     - ZERO secondary subtitles or mismatched product names on covers
     """
     W, H = 1080, 1350
+    bg_img = load_rgb(bg_img)
     base = crop_fill(bg_img, W, H, focus_x, focus_y)
     base = add_gradient_overlay(base, top_alpha=85, bottom_alpha=155)
     draw = ImageDraw.Draw(base)
@@ -460,12 +629,13 @@ def make_framed_editorial_slide(img, top_kicker, headline_italic, focus_x=0.5, f
     - Shows ONLY the italic serif headline below the image (no multi-line subtitle paragraph underneath)
     """
     W, H = 1080, 1350
+    img = load_rgb(img)
     canvas = Image.new("RGB", (W, H), (250, 247, 242))
     draw = ImageDraw.Draw(canvas)
 
     draw_tracked_text(draw, W / 2, 66, top_kicker.upper(), font_sans(18), fill=(115, 108, 98), tracking=6)
 
-    # Adaptive frame sizing so vertical product images (like the 1L blown-glass carafe) are NEVER cropped at top/bottom
+    # Adaptive frame sizing so vertical and horizontal product images are NEVER cropped
     iw, ih = img.size
     aspect = iw / ih
     max_fw, max_fh = 880, 960
@@ -473,8 +643,12 @@ def make_framed_editorial_slide(img, top_kicker, headline_italic, focus_x=0.5, f
         # Vertical portrait photo: use full 960px height and matching width so 100% of vertical product is visible
         fh = max_fh
         fw = max(680, min(max_fw, int(round(fh * aspect))))
+    elif aspect > 1.15:
+        # Wide landscape photo: use full 880px width and matching height so left/right edges are never cut off
+        fw = max_fw
+        fh = max(620, min(880, int(round(fw / aspect))))
     else:
-        # Square or landscape photo: use 880x880 square frame
+        # Square or near-square photo: use 880x880 square frame
         fw, fh = 880, 880
 
     photo = crop_fill(img, fw, fh, focus_x, focus_y)
@@ -701,56 +875,85 @@ inp.markAsFinished(); let g=DispatchGroup(); g.enter(); wr.finishWriting{{g.leav
     mux_audio_into_mp4(silent_mp4, audio_m4a, out_mp4)
     print(f"Rendered vertical video with embedded music: {out_mp4}")
 
-# Load 100% Uncropped Authentic Photography (_orig.jpg & full product shots — NEVER pre-cropped _std.jpg)
-scene1 = Image.open(os.path.join(BASE_DIR, "work/video_assets/gen/scene1.jpg")).convert("RGB")
-scene2 = Image.open(os.path.join(BASE_DIR, "work/video_assets/gen/scene2.jpg")).convert("RGB")
-scene3 = Image.open(os.path.join(BASE_DIR, "work/video_assets/gen/scene3.jpg")).convert("RGB")
-scene4 = Image.open(os.path.join(BASE_DIR, "work/video_assets/gen/scene4.jpg")).convert("RGB")
-scene5 = Image.open(os.path.join(BASE_DIR, "work/video_assets/gen/scene5.jpg")).convert("RGB")
+# 100% Uncropped Authentic Photography paths (lazy-loaded on demand per day)
+scene1 = os.path.join(BASE_DIR, "work/video_assets/gen/scene1.jpg")
+scene2 = os.path.join(BASE_DIR, "work/video_assets/gen/scene2.jpg")
+scene3 = os.path.join(BASE_DIR, "work/video_assets/gen/scene3.jpg")
+scene4 = os.path.join(BASE_DIR, "work/video_assets/gen/scene4.jpg")
+scene5 = os.path.join(BASE_DIR, "work/video_assets/gen/scene5.jpg")
 
-abeille_pitcher_full = Image.open(os.path.join(STD_DIR, "jarra-de-cristal-abeille-1l/sec_4_orig.jpg")).convert("RGB")
-abeille_carafe_full = Image.open(os.path.join(STD_DIR, "jarra-de-vidrio-soplado-abeille-1l/sec_3_orig.jpg")).convert("RGB")
-abeille_minibol_full = Image.open(os.path.join(STD_DIR, "mini-bol-abeille-27-cl/sec_3_orig.jpg")).convert("RGB")
-pearl_bowl_full = Image.open(os.path.join(STD_DIR, "ensaladera-costa-nova-pearl-27cm/sec_4_orig.jpg")).convert("RGB")
-alheli_pitcher_full = Image.open(os.path.join(STD_DIR, "jarra-alheli-cote-table-2-3-l/sec_3_orig.jpg")).convert("RGB")
-livlig_wall_full = Image.open(os.path.join(STD_DIR, "soporte-de-manguera-graceful-green-livlig/sec_2_orig.jpg")).convert("RGB")
-livlig_tap_full = Image.open(os.path.join(STD_DIR, "grifo-de-jardin-con-roseta-green-livlig/sec_3_orig.jpg")).convert("RGB")
-lemon_book_full = Image.open(os.path.join(STD_DIR, "the-gourmands-lemon/primary.jpg")).convert("RGB")
-umbel_full = Image.open(os.path.join(BASE_DIR, "work/umbel_luxury.jpg")).convert("RGB")
-casalopez_table_full = Image.open(os.path.join(STD_DIR, "mantel-individual-lino-majorque-vert-olive-casa-lopez-paris/sec_2_orig.jpg")).convert("RGB")
-casalopez_napkin_full = Image.open(os.path.join(STD_DIR, "servilleta-lino-emperatriz-casa-lopez-paris/sec_2_orig.jpg")).convert("RGB")
-viana_fans_full = Image.open(os.path.join(STD_DIR, "abanico-de-lino-santanyi-the-viana-fan/sec_3_orig.jpg")).convert("RGB")
-pearl_teapot_full = Image.open(os.path.join(STD_DIR, "lechera-pearl-10cl-costa-nova/sec_2_orig.jpg")).convert("RGB")
-perloa_teacup_full = Image.open(os.path.join(STD_DIR, "taza-de-cafe-c-plato-perloa-cote-table/sec_4_orig.jpg")).convert("RGB")
+abeille_pitcher_full = os.path.join(STD_DIR, "jarra-de-cristal-abeille-1l/sec_4_orig.jpg")
+abeille_carafe_full = os.path.join(STD_DIR, "jarra-de-vidrio-soplado-abeille-1l/sec_3_orig.jpg")
+abeille_minibol_full = os.path.join(STD_DIR, "mini-bol-abeille-27-cl/sec_3_orig.jpg")
+pearl_bowl_full = os.path.join(STD_DIR, "ensaladera-costa-nova-pearl-27cm/sec_4_orig.jpg")
+alheli_pitcher_full = os.path.join(STD_DIR, "jarra-alheli-cote-table-2-3-l/sec_3_orig.jpg")
+livlig_wall_full = os.path.join(STD_DIR, "soporte-de-manguera-graceful-green-livlig/sec_2_orig.jpg")
+livlig_tap_full = os.path.join(STD_DIR, "grifo-de-jardin-con-roseta-green-livlig/sec_3_orig.jpg")
+lemon_book_full = os.path.join(STD_DIR, "the-gourmands-lemon/primary.jpg")
+umbel_full = os.path.join(BASE_DIR, "work/umbel_luxury.jpg")
+casalopez_table_full = os.path.join(STD_DIR, "mantel-individual-lino-majorque-vert-olive-casa-lopez-paris/sec_2_orig.jpg")
+casalopez_napkin_full = os.path.join(STD_DIR, "servilleta-lino-emperatriz-casa-lopez-paris/sec_2_orig.jpg")
+viana_fans_full = os.path.join(STD_DIR, "abanico-de-lino-santanyi-the-viana-fan/sec_3_orig.jpg")
+pearl_teapot_full = os.path.join(STD_DIR, "lechera-pearl-10cl-costa-nova/sec_2_orig.jpg")
+perloa_teacup_full = os.path.join(STD_DIR, "taza-de-cafe-c-plato-perloa-cote-table/sec_4_orig.jpg")
 
 # Week 2 Uncropped Photography (Days 8–14)
-oiseaux_salon_full = Image.open(os.path.join(STD_DIR, "jarra-de-servicio-oiseaux-casa-lopez-paris/sec_4_orig.jpg")).convert("RGB")
-blue_flower_bucket_full = Image.open(os.path.join(STD_DIR, "hielera-de-ceramica-blue-flower-casa-lopez-paris/sec_3_orig.jpg")).convert("RGB")
-wish_me_luck_bucket_full = Image.open(os.path.join(STD_DIR, "hielera-de-ceramica-wish-me-luck-casa-lopez-paris/sec_3_orig.jpg")).convert("RGB")
+oiseaux_salon_full = os.path.join(STD_DIR, "jarra-de-servicio-oiseaux-casa-lopez-paris/sec_4_orig.jpg")
+blue_flower_bucket_full = os.path.join(STD_DIR, "hielera-de-ceramica-blue-flower-casa-lopez-paris/sec_3_orig.jpg")
+wish_me_luck_bucket_full = os.path.join(STD_DIR, "hielera-de-ceramica-wish-me-luck-casa-lopez-paris/sec_3_orig.jpg")
 
-miranda_picnic_full = Image.open(os.path.join(STD_DIR, "taza-de-te-c-plato-royal-albert-x-miranda-kerr-friendship/sec_4_orig.jpg")).convert("RGB")
-miranda_teacup_full = Image.open(os.path.join(STD_DIR, "taza-de-te-c-plato-royal-albert-x-miranda-kerr-friendship/sec_2_orig.jpg")).convert("RGB")
-old_country_roses_full = Image.open(os.path.join(STD_DIR, "servidor-de-te-royal-albert-old-country-roses/sec_3_orig.jpg")).convert("RGB")
+miranda_picnic_full = os.path.join(STD_DIR, "taza-de-te-c-plato-royal-albert-x-miranda-kerr-friendship/sec_4_orig.jpg")
+miranda_teacup_full = os.path.join(STD_DIR, "taza-de-te-c-plato-royal-albert-x-miranda-kerr-friendship/sec_2_orig.jpg")
+old_country_roses_full = os.path.join(STD_DIR, "servidor-de-te-royal-albert-old-country-roses/sec_3_orig.jpg")
 
-marshall_duo_full = Image.open(os.path.join(STD_DIR, "altavoz-portatil-middleton-ii-cream-marshall/sec_6_orig.jpg")).convert("RGB")
-jazz_kissa_full = Image.open(os.path.join(STD_DIR, "jazz-kissa-the-soul-of-japanese-listening-culture/primary.jpg")).convert("RGB")
-jazz_covers_full = Image.open(os.path.join(STD_DIR, "joaquim-paulo-jazz-covers/primary.jpg")).convert("RGB")
+marshall_duo_full = os.path.join(STD_DIR, "altavoz-portatil-middleton-ii-cream-marshall/sec_6_orig.jpg")
+jazz_kissa_full = os.path.join(STD_DIR, "jazz-kissa-the-soul-of-japanese-listening-culture/primary.jpg")
+jazz_covers_full = os.path.join(STD_DIR, "joaquim-paulo-jazz-covers/primary.jpg")
 
-riviera_garden_full = Image.open(os.path.join(STD_DIR, "plato-llano-postre-costa-nova-riviera-22cm/sec_4_orig.jpg")).convert("RGB")
-riviera_table_full = Image.open(os.path.join(STD_DIR, "plato-llano-postre-costa-nova-riviera-22cm/sec_3_orig.jpg")).convert("RGB")
-perloa_bowl_full = Image.open(os.path.join(STD_DIR, "ensaladera-perloa-21-cm-cote-table/sec_2_orig.jpg")).convert("RGB")
+riviera_garden_full = os.path.join(STD_DIR, "plato-llano-postre-costa-nova-riviera-22cm/sec_4_orig.jpg")
+riviera_table_full = os.path.join(STD_DIR, "plato-llano-postre-costa-nova-riviera-22cm/sec_3_orig.jpg")
+perloa_bowl_full = os.path.join(STD_DIR, "ensaladera-perloa-21-cm-cote-table/sec_2_orig.jpg")
 
-lamp_vert_olive_full = Image.open(os.path.join(STD_DIR, "pie-de-lampara-vert-olive-casa-lopez-paris/sec_2_orig.jpg")).convert("RGB")
-lamp_ecru_full = Image.open(os.path.join(STD_DIR, "pie-de-lampara-ecru-casa-lopez-paris/sec_3_orig.jpg")).convert("RGB")
-lamp_green_full = Image.open(os.path.join(STD_DIR, "pie-de-lampara-green-casa-lopez-paris/sec_2_orig.jpg")).convert("RGB")
+lamp_vert_olive_full = os.path.join(STD_DIR, "pie-de-lampara-vert-olive-casa-lopez-paris/sec_2_orig.jpg")
+lamp_ecru_full = os.path.join(STD_DIR, "pie-de-lampara-ecru-casa-lopez-paris/sec_3_orig.jpg")
+lamp_green_full = os.path.join(STD_DIR, "pie-de-lampara-green-casa-lopez-paris/sec_2_orig.jpg")
 
-steamery_duo_full = Image.open(os.path.join(STD_DIR, "plancha-cirrus-3-iron-sand-steamery/sec_6_orig.jpg")).convert("RGB")
-steamery_pilo_full = Image.open(os.path.join(STD_DIR, "quitapelusas-electrico-pilo-2-sand-steamery/sec_5_orig.jpg")).convert("RGB")
-steamery_brush_full = Image.open(os.path.join(STD_DIR, "cepillo-de-cuidado-textil-sand-steamery/sec_2_orig.jpg")).convert("RGB")
+steamery_duo_full = os.path.join(STD_DIR, "plancha-cirrus-3-iron-sand-steamery/sec_6_orig.jpg")
+steamery_pilo_full = os.path.join(STD_DIR, "quitapelusas-electrico-pilo-2-sand-steamery/sec_5_orig.jpg")
+steamery_brush_full = os.path.join(STD_DIR, "cepillo-de-cuidado-textil-sand-steamery/sec_2_orig.jpg")
 
-printworks_four_full = Image.open(os.path.join(STD_DIR, "juego-cuatro-en-raya-printworks/sec_3_orig.jpg")).convert("RGB")
-printworks_chess_full = Image.open(os.path.join(STD_DIR, "ajedrez-clasico/sec_2_orig.jpg")).convert("RGB")
-printworks_frescobol_full = Image.open(os.path.join(STD_DIR, "juego-de-raquetas-frescobol-printworks/sec_4_orig.jpg")).convert("RGB")
+printworks_four_full = os.path.join(STD_DIR, "juego-cuatro-en-raya-printworks/sec_3_orig.jpg")
+printworks_chess_full = os.path.join(STD_DIR, "ajedrez-clasico/sec_2_orig.jpg")
+printworks_frescobol_full = os.path.join(STD_DIR, "juego-de-raquetas-frescobol-printworks/sec_4_orig.jpg")
+
+# Week 3 Uncropped Photography (Days 15–21)
+cadette_coupe_full = os.path.join(STD_DIR, "copa-de-helado-cadette-la-rochere/sec_2_orig.jpg")
+antillaise_goblet_full = os.path.join(STD_DIR, "copa-antillaise-29-cl-la-rochere/sec_2_orig.jpg")
+sabre_bamboo_dessert_full = os.path.join(STD_DIR, "servidor-de-tartas-panda-bamboo-sabre-paris/sec_3_orig.jpg")
+
+oiseaux_plate_full = os.path.join(STD_DIR, "plato-llano-oiseaux-casa-lopez-paris/sec_5_orig.jpg")
+majorque_yellow_full = os.path.join(STD_DIR, "mantel-individual-lino-majorque-yellow-casa-lopez-paris/sec_2_orig.jpg")
+arcos_napkin_full = os.path.join(STD_DIR, "servilleta-lino-arcos-casa-lopez-paris/sec_2_orig.jpg")
+
+mojoo_sting_full = os.path.join(STD_DIR, "caja-para-relojes-y-joyas-sting-mojoo/sec_2_orig.jpg")
+mojoo_latte_full = os.path.join(STD_DIR, "bandeja-lacada-lux-latte-mojoo/sec_2_orig.jpg")
+mojoo_indigo_full = os.path.join(STD_DIR, "bandeja-lacada-lux-indigo-mojoo/sec_2_orig.jpg")
+
+plint_crema_teapot_full = os.path.join(STD_DIR, "tetera-artesanal-crema-1-5l/sec_2_orig.jpg")
+plint_bread_box_full = os.path.join(STD_DIR, "panera-color-crema-34cm/sec_2_orig.jpg")
+plint_leaf_teapot_full = os.path.join(STD_DIR, "tetera-artesanal-leaf-1-5l/sec_2_orig.jpg")
+
+printworks_seafood_full = os.path.join(STD_DIR, "kit-esencial-para-amantes-de-mariscos/sec_4_orig.jpg")
+printworks_domino_full = os.path.join(STD_DIR, "juego-de-domino-printworks/sec_3_orig.jpg")
+printworks_album_full = os.path.join(STD_DIR, "album-de-fotografia/sec_3_orig.jpg")
+
+livlig_greige_wall_full = os.path.join(STD_DIR, "soporte-de-manguera-gentle-greige-livlig/sec_2_orig.jpg")
+livlig_greige_brass_full = os.path.join(STD_DIR, "conjunto-de-conexion-de-manguera-de-laton-livlig/sec_5_orig.jpg")
+livlig_brass_closeup_full = os.path.join(STD_DIR, "conjunto-de-conexion-de-manguera-de-laton-livlig/sec_2_orig.jpg")
+
+bon_voyage_tote_full = os.path.join(STD_DIR, "bolso-bon-voyage-casa-lopez-paris/sec_5_orig.jpg")
+toasty_lilac_planner_full = os.path.join(STD_DIR, "planificador-con-boton-2026-toasty-lilac-tinne-mia/sec_2_orig.jpg")
+rose_grid_notebooks_full = os.path.join(STD_DIR, "set-de-cuadernos-rose-grid-y-ginger-blossom/sec_4_orig.jpg")
 
 DAYS_SPEC = [
     {
@@ -1216,23 +1419,257 @@ DAYS_SPEC = [
             {"title": "Idea 9", "artist": "Gibran Alcocer", "search": "Idea 9 Gibran Alcocer", "tag": "Sunday Piano · Business Safe"},
             {"title": "Comptine d'un autre été", "artist": "Yann Tiersen", "search": "Comptine d un autre ete Yann Tiersen", "tag": "European Classic · 100% IG"}
         ]
+    },
+    # --- WEEK 3 (DAYS 15–21) ---
+    {
+        "day": 15,
+        "date": "2026-11-16",
+        "weekday": "Monday · Nov 16",
+        "edit_number": "THE FRENCH DESSERT TABLE",
+        "title": "La Rochère Crystal & Sabre Bamboo",
+        "pillar": "The Art of Hosting",
+        "cover_bg": cadette_coupe_full,
+        "cover_focus": (0.5, 0.52),
+        "cover_line1": "The Dessert Table",
+        "slide2_img": antillaise_goblet_full,
+        "slide2_focus": (0.5, 0.5),
+        "slide2_kicker": "LA ROCHÈRE · FRANCE 1475",
+        "slide2_head": "Fluted Crystal in Afternoon Light",
+        "slide3_img": sabre_bamboo_dessert_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "SABRE · PARIS",
+        "slide3_head": "Natural Bamboo for the Table",
+        "edit_title": "The French Dessert Table",
+        "edit_sub": "La Rochère & Sabre Paris",
+        "products": ["copa_cadette", "copa_antillaise", "servidor_tartas_bambu", "cuchillo_tarta_bambu"],
+        "ig_caption": "THE FRENCH DESSERT TABLE — Late-afternoon rituals in pressed crystal and natural bamboo.\n\nSculpted Cadette coupes and Antillaise goblets from La Rochère, France’s oldest glassworks since 1475, paired with Sabre Paris’ iconic Panda Bamboo cake server and knife.\n\nExplore the dessert table edit via the product tags and the link in our bio.\n\n#NahiaHome #LaRochere #SabreParis #FrenchTable #ArtDeLaTable",
+        "tiktok_caption": "THE FRENCH DESSERT TABLE · Serving sorbet and homemade tart with La Rochère fluted crystal and Sabre Paris bamboo cutlery. Shop at nahiahome.com #NahiaHome #LaRochere #SabreParis #FrenchTable #ArtDeLaTable",
+        "audio_suggestion": "La valse d'Amélie — Yann Tiersen",
+        "ig_search_query": "La valse d Amelie Yann Tiersen",
+        "audio_options": [
+            {"title": "La valse d'Amélie", "artist": "Yann Tiersen", "search": "La valse d Amelie Yann Tiersen", "tag": "Parisian Classic · 100% IG"},
+            {"title": "Amore mio aiutami", "artist": "Piero Piccioni", "search": "Amore mio aiutami Piero Piccioni", "tag": "Warm Cinema Lounge · 100% IG"},
+            {"title": "Idea 10", "artist": "Gibran Alcocer", "search": "Idea 10 Gibran Alcocer", "tag": "Luxury Piano · Business Safe"}
+        ]
+    },
+    {
+        "day": 16,
+        "date": "2026-11-17",
+        "weekday": "Tuesday · Nov 17",
+        "edit_number": "THE PROVENCE TABLE",
+        "title": "Casa López Oiseaux & Sunlit Linen",
+        "pillar": "Iconic Objects & Provenance",
+        "cover_bg": oiseaux_plate_full,
+        "cover_focus": (0.5, 0.55),
+        "cover_line1": "The Provence Table",
+        "slide2_img": majorque_yellow_full,
+        "slide2_focus": (0.5, 0.48),
+        "slide2_kicker": "CASA LÓPEZ · PARIS",
+        "slide2_head": "Sunlit Linen in Majorque Yellow",
+        "slide3_img": arcos_napkin_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "ARTISANAL TABLE TEXTILES",
+        "slide3_head": "Botanical Embroidery in Cobalt",
+        "edit_title": "The Provence Table",
+        "edit_sub": "Casa López · Paris",
+        "products": ["plato_llano_oiseaux", "mantel_majorque_yellow", "servilleta_arcos"],
+        "ig_caption": "THE PROVENCE TABLE — Painted earthenware and sunlit French linen.\n\nCasa López Paris’ hand-painted Oiseaux dinner plates layered alongside Majorque yellow-trimmed placemats and Arcos linen napkins stitched with cobalt botanical motifs.\n\nDiscover the Provençal table edit through the product tags and the link in our bio.\n\n#NahiaHome #CasaLopez #ProvenceStyle #TableLinens #ArtDeLaTable",
+        "tiktok_caption": "THE PROVENCE TABLE · Setting an outdoor Provençal lunch with hand-painted Casa López Oiseaux plates and embroidered French linen. Explore at nahiahome.com #NahiaHome #CasaLopez #ProvenceStyle #TableLinens #ArtDeLaTable",
+        "audio_suggestion": "Easy Lovers — Piero Piccioni",
+        "ig_search_query": "Easy Lovers Piero Piccioni",
+        "audio_options": [
+            {"title": "Easy Lovers", "artist": "Piero Piccioni", "search": "Easy Lovers Piero Piccioni", "tag": "Mediterranean Cinema · 100% IG"},
+            {"title": "LOVE", "artist": "Sofiane Pamart", "search": "LOVE Sofiane Pamart", "tag": "Parisian Piano · Business Safe"},
+            {"title": "Rue des trois frères", "artist": "Fabrizio Paterlini", "search": "Rue des trois freres Fabrizio Paterlini", "tag": "Acoustic Piano · 100% IG"}
+        ]
+    },
+    {
+        "day": 17,
+        "date": "2026-11-18",
+        "weekday": "Wednesday · Nov 18",
+        "edit_number": "THE LACQUER EDIT",
+        "title": "Mojoo Lacquered Trays & Shagreen",
+        "pillar": "Objects of Desire",
+        "cover_bg": mojoo_sting_full,
+        "cover_focus": (0.5, 0.55),
+        "cover_line1": "The Dressing Edit",
+        "slide2_img": mojoo_latte_full,
+        "slide2_focus": (0.5, 0.5),
+        "slide2_kicker": "MOJOO · DENMARK",
+        "slide2_head": "High-Gloss Lacquer in Warm Latte",
+        "slide3_img": mojoo_indigo_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "SCANDINAVIAN ORGANISATION",
+        "slide3_head": "Quiet Order for the Bedside",
+        "edit_title": "The Lacquer & Dressing Edit",
+        "edit_sub": "Mojoo · Denmark",
+        "products": ["caja_sting_mojoo", "bandeja_lux_latte", "bandeja_lux_indigo"],
+        "ig_caption": "THE LACQUER EDIT — Tactile organisation crafted in Denmark by Mojoo.\n\nThe glass-lidded Sting watch and jewellery box meets hand-lacquered Lux trays in Warm Latte and Indigo—bringing calm precision to dressing tables and bedside consoles.\n\nExplore the collection at nahiahome.com.\n\n#NahiaHome #Mojoo #DanishDesign #InteriorStyling #QuietLuxury",
+        "tiktok_caption": "THE LACQUER EDIT · Danish craftsmanship by Mojoo: the Sting shagreen jewellery box and high-gloss lacquered Lux trays. Shop at nahiahome.com #NahiaHome #Mojoo #DanishDesign #InteriorStyling #QuietLuxury",
+        "audio_suggestion": "Ab Ovo — Joep Beving",
+        "ig_search_query": "Ab Ovo Joep Beving",
+        "audio_options": [
+            {"title": "Ab Ovo", "artist": "Joep Beving", "search": "Ab Ovo Joep Beving", "tag": "Warm Felt Piano · 100% IG"},
+            {"title": "Eden", "artist": "Hania Rani", "search": "Eden Hania Rani", "tag": "Minimalist Piano · Business Safe"},
+            {"title": "Saman", "artist": "Ólafur Arnalds", "search": "Saman Olafur Arnalds", "tag": "Nordic Ambient · 100% IG"}
+        ]
+    },
+    {
+        "day": 18,
+        "date": "2026-11-19",
+        "weekday": "Thursday · Nov 19",
+        "edit_number": "THE MORNING KITCHEN",
+        "title": "Plint Denmark Teapots & Bread Box",
+        "pillar": "Slow Living Rituals",
+        "cover_bg": plint_crema_teapot_full,
+        "cover_focus": (0.5, 0.52),
+        "cover_line1": "The Morning Kitchen",
+        "slide2_img": plint_bread_box_full,
+        "slide2_focus": (0.5, 0.5),
+        "slide2_kicker": "PLINT · DENMARK",
+        "slide2_head": "Warm Enamel & Fresh Sourdough",
+        "slide3_img": plint_leaf_teapot_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "DANISH CERAMIC RITUALS",
+        "slide3_head": "Loose-Leaf Tea in Soft Sage",
+        "edit_title": "The Morning Kitchen Edit",
+        "edit_sub": "Plint · Denmark",
+        "products": ["tetera_plint_crema", "panera_plint_crema", "tetera_plint_leaf"],
+        "ig_caption": "THE MORNING KITCHEN — Warm rituals shaped in Denmark by Plint.\n\nFrom the 1.5 L glazed stoneware teapots with stainless-steel infusers in Cream and Leaf to the 34 cm enamel bread box—functional pieces designed to live quietly on the counter.\n\nDiscover the kitchen collection via the link in our bio.\n\n#NahiaHome #PlintDenmark #SlowMorning #KitchenDesign #NordicHome",
+        "tiktok_caption": "THE MORNING KITCHEN · Unhurried breakfast rituals with Plint Denmark’s ceramic teapots and classic cream enamel bread box. Explore at nahiahome.com #NahiaHome #PlintDenmark #SlowMorning #KitchenDesign #NordicHome",
+        "audio_suggestion": "Sleeping Lotus — Joep Beving",
+        "ig_search_query": "Sleeping Lotus Joep Beving",
+        "audio_options": [
+            {"title": "Sleeping Lotus", "artist": "Joep Beving", "search": "Sleeping Lotus Joep Beving", "tag": "Morning Felt Piano · 100% IG"},
+            {"title": "Nuvole Bianche", "artist": "Ludovico Einaudi", "search": "Nuvole Bianche Ludovico Einaudi", "tag": "Acoustic Piano · 100% IG"},
+            {"title": "Ambre", "artist": "Nils Frahm", "search": "Ambre Nils Frahm", "tag": "Nordic Piano · Business Safe"}
+        ]
+    },
+    {
+        "day": 19,
+        "date": "2026-11-20",
+        "weekday": "Friday · Nov 20",
+        "edit_number": "THE HOSTING ARCHIVE",
+        "title": "Printworks Entertaining & Keepsakes",
+        "pillar": "Curated Gift Guide",
+        "cover_bg": printworks_seafood_full,
+        "cover_focus": (0.5, 0.5),
+        "cover_line1": "The Hosting Archive",
+        "slide2_img": printworks_domino_full,
+        "slide2_focus": (0.5, 0.5),
+        "slide2_kicker": "PRINTWORKS · STOCKHOLM",
+        "slide2_head": "Parlour Games for the Coffee Table",
+        "slide3_img": printworks_album_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "HEIRLOOM KEEPSAKES",
+        "slide3_head": "Linen-Bound Memories on Display",
+        "edit_title": "The Hosting Archive",
+        "edit_sub": "Printworks · Stockholm",
+        "products": ["kit_mariscos_printworks", "domino_printworks", "album_printworks"],
+        "ig_caption": "THE HOSTING ARCHIVE — Everyday gatherings wrapped in Swedish linen.\n\nPrintworks’ linen-bound Seafood Lovers Essential Toolkit for oyster and lobster dinners, paired with the Classic Domino set and the gold-foiled cloth photo album.\n\nExplore the complete gift and hosting edit at nahiahome.com.\n\n#NahiaHome #Printworks #ArtOfHosting #GiftGuide #CoffeeTableDecor",
+        "tiktok_caption": "THE HOSTING ARCHIVE · Printworks Stockholm essentials made to stay out on the table: Seafood Tools box, Domino set, and linen photo album. Shop at nahiahome.com #NahiaHome #Printworks #ArtOfHosting #GiftGuide #CoffeeTableDecor",
+        "audio_suggestion": "Reflections — Toshifumi Hinata",
+        "ig_search_query": "Reflections Toshifumi Hinata",
+        "audio_options": [
+            {"title": "Reflections", "artist": "Toshifumi Hinata", "search": "Reflections Toshifumi Hinata", "tag": "Viral Violin & Piano · 100% IG"},
+            {"title": "Camille 2000", "artist": "Piero Piccioni", "search": "Camille 2000 Piero Piccioni", "tag": "Vintage Lounge · 100% IG"},
+            {"title": "Idea 22", "artist": "Gibran Alcocer", "search": "Idea 22 Gibran Alcocer", "tag": "Editorial Piano · Business Safe"}
+        ]
+    },
+    {
+        "day": 20,
+        "date": "2026-11-21",
+        "weekday": "Saturday · Nov 21",
+        "edit_number": "THE COURTYARD EDIT",
+        "title": "Livlig Gentle Greige & Solid Brass",
+        "pillar": "The Exterior Sanctuary",
+        "cover_bg": livlig_greige_wall_full,
+        "cover_focus": (0.55, 0.48),
+        "cover_line1": "Sand & Solid Brass",
+        "slide2_img": livlig_greige_brass_full,
+        "slide2_focus": (0.5, 0.5),
+        "slide2_kicker": "LIVLIG · GARDEN ARCHITECTURE",
+        "slide2_head": "Machined Brass & Soft Greige",
+        "slide3_img": livlig_brass_closeup_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "ARCHITECTURAL HARDWARE",
+        "slide3_head": "Tactile Details Built to Patina",
+        "edit_title": "The Sand & Brass Courtyard",
+        "edit_sub": "Livlig · Garden Architecture",
+        "products": ["manguera_greige_livlig", "soporte_greige_livlig", "conexion_laton_livlig", "boquilla_laton_livlig"],
+        "ig_caption": "THE COURTYARD EDIT — Warm limestone tones and solid brass in the garden.\n\nLivlig’s matte Gentle Greige 20M hose and powder-coated wall holder meet machined unlacquered brass connectors and spray nozzles designed to patina naturally outdoors.\n\nDiscover the exterior collection via the link in our bio.\n\n#NahiaHome #Livlig #GardenArchitecture #BrassHardware #OutdoorLiving",
+        "tiktok_caption": "THE COURTYARD EDIT · Livlig garden architecture in Gentle Greige and solid brass—quiet hardware for sunlit courtyards. Explore at nahiahome.com #NahiaHome #Livlig #GardenArchitecture #BrassHardware #OutdoorLiving",
+        "audio_suggestion": "Idea 15 — Gibran Alcocer",
+        "ig_search_query": "Idea 15 Gibran Alcocer",
+        "audio_options": [
+            {"title": "Idea 15", "artist": "Gibran Alcocer", "search": "Idea 15 Gibran Alcocer", "tag": "Architectural Piano · 100% IG"},
+            {"title": "Una Mattina", "artist": "Ludovico Einaudi", "search": "Una Mattina Ludovico Einaudi", "tag": "Neoclassical Piano · 100% IG"},
+            {"title": "Bluebird", "artist": "Alexis Ffrench", "search": "Bluebird Alexis Ffrench", "tag": "Solo Piano · Business Safe"}
+        ]
+    },
+    {
+        "day": 21,
+        "date": "2026-11-22",
+        "weekday": "Sunday · Nov 22",
+        "edit_number": "THE JOURNEY EDIT",
+        "title": "Casa López Bon Voyage & Tinne+Mia",
+        "pillar": "Slow Sunday Living",
+        "cover_bg": bon_voyage_tote_full,
+        "cover_focus": (0.48, 0.52),
+        "cover_line1": "Bon Voyage",
+        "slide2_img": toasty_lilac_planner_full,
+        "slide2_focus": (0.5, 0.5),
+        "slide2_kicker": "TINNE+MIA · NETHERLANDS",
+        "slide2_head": "Woven Linen for Slow Notes",
+        "slide3_img": rose_grid_notebooks_full,
+        "slide3_focus": (0.5, 0.5),
+        "slide3_kicker": "TACTILE STATIONERY",
+        "slide3_head": "Fine Paper & Quiet Rituals",
+        "edit_title": "The Journey & Paper Edit",
+        "edit_sub": "Casa López & Tinne+Mia",
+        "products": ["bolso_bon_voyage", "planificador_toasty_lilac", "cuadernos_rose_grid"],
+        "ig_caption": "THE JOURNEY EDIT — Packing light for Sunday escapes.\n\nCasa López Paris’ heavy canvas Bon Voyage tote with embroidered bird crest, paired with Tinne+Mia’s Toasty Lilac linen button planner and Rose Grid printed notebooks.\n\nExplore our stationery and travel objects at nahiahome.com.\n\n#NahiaHome #CasaLopez #TinneAndMia #StationeryLove #SlowLiving",
+        "tiktok_caption": "THE JOURNEY EDIT · Weekend departures with Casa López’ Bon Voyage canvas tote and Tinne+Mia linen stationery. Discover the collection at nahiahome.com #NahiaHome #CasaLopez #TinneAndMia #StationeryLove #SlowLiving",
+        "audio_suggestion": "Solas — Jamie Duffy",
+        "ig_search_query": "Solas Jamie Duffy",
+        "audio_options": [
+            {"title": "Solas", "artist": "Jamie Duffy", "search": "Solas Jamie Duffy", "tag": "Sunday Heritage Piano · 100% IG"},
+            {"title": "Clair de Lune", "artist": "Claude Debussy", "search": "Clair de Lune Claude Debussy", "tag": "Classical Piano · 100% IG"},
+            {"title": "Ala", "artist": "Joep Beving", "search": "Ala Joep Beving", "tag": "Warm Calm Piano · Business Safe"}
+        ]
     }
 ]
 
 manifest = []
 
+only_days = None
+for i, arg in enumerate(os.sys.argv):
+    if arg == "--only-days" and i + 1 < len(os.sys.argv):
+        spec = os.sys.argv[i + 1]
+        only_days = set()
+        for part in spec.split(","):
+            if "-" in part:
+                a, b = part.split("-", 1)
+                only_days.update(range(int(a), int(b) + 1))
+            else:
+                only_days.add(int(part))
+
+manifest_only = "--manifest-only" in os.sys.argv
+
 for d in DAYS_SPEC:
     day_num = d["day"]
     day_folder = os.path.join(ASSETS_DIR, f"day_{day_num:02d}")
     os.makedirs(day_folder, exist_ok=True)
-    print(f"=== Generating Day {day_num}: {d['title']} ===")
+    should_render = (not manifest_only) and (only_days is None or day_num in only_days)
+    if should_render:
+        print(f"=== Generating Day {day_num}: {d['title']} ===")
 
     p1 = os.path.join(day_folder, "ig_slide_1_cover.jpg")
     p2 = os.path.join(day_folder, "ig_slide_2_detail.jpg")
     p3 = os.path.join(day_folder, "ig_slide_3_story.jpg")
     p4 = os.path.join(day_folder, "ig_slide_4_shop_edit.jpg")
 
-    if "--manifest-only" not in os.sys.argv:
+    if should_render:
         cfx, cfy = d.get("cover_focus", (0.5, 0.5))
         s1 = make_cover_slide(d["cover_bg"], d["edit_number"], d["cover_line1"], cfx, cfy)
         s1.save(p1, quality=94)
@@ -1253,15 +1690,16 @@ for d in DAYS_SPEC:
     # Create a single 1-click ZIP bundle containing all 4 slides + caption (+ AI video if present)
     zip_filename = f"nahia_day_{day_num:02d}_all_slides.zip"
     zip_full_path = os.path.join(day_folder, zip_filename)
-    with zipfile.ZipFile(zip_full_path, "w", zipfile.ZIP_DEFLATED) as zf:
-        for idx_s, spath in enumerate([p1, p2, p3, p4], 1):
-            if os.path.exists(spath):
-                zf.write(spath, arcname=f"nahia_day_{day_num:02d}_slide_{idx_s}.jpg")
-        zf.writestr(f"nahia_day_{day_num:02d}_caption.txt", d["ig_caption"])
-        if ai_video_rel:
-            v_abs = os.path.join(STUDIO_DIR, ai_video_rel)
-            if os.path.exists(v_abs):
-                zf.write(v_abs, arcname=f"nahia_day_{day_num:02d}_ai_video.mp4")
+    if should_render or not os.path.exists(zip_full_path):
+        with zipfile.ZipFile(zip_full_path, "w", zipfile.ZIP_DEFLATED) as zf:
+            for idx_s, spath in enumerate([p1, p2, p3, p4], 1):
+                if os.path.exists(spath):
+                    zf.write(spath, arcname=f"nahia_day_{day_num:02d}_slide_{idx_s}.jpg")
+            zf.writestr(f"nahia_day_{day_num:02d}_caption.txt", d["ig_caption"])
+            if ai_video_rel:
+                v_abs = os.path.join(STUDIO_DIR, ai_video_rel)
+                if os.path.exists(v_abs):
+                    zf.write(v_abs, arcname=f"nahia_day_{day_num:02d}_ai_video.mp4")
 
     manifest.append({
         "day": day_num,
