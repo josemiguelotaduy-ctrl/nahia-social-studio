@@ -126,6 +126,41 @@
       background: #FFFFFF;
       box-shadow: 0 8px 24px rgba(28, 25, 22, 0.08);
     }
+    .day-card.christmas-card {
+      border-color: #C7B693;
+      background: #FCF9F2;
+    }
+    .day-card.christmas-card:hover {
+      border-color: #2C3A2F;
+    }
+    .day-card.christmas-card.active {
+      border: 2px solid #2C3A2F;
+      background: #FFFFFF;
+      box-shadow: 0 8px 24px rgba(44, 58, 47, 0.14);
+    }
+    .christmas-pill {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      background: #2C3A2F;
+      color: #FAF7F2;
+      font-size: 8.5px;
+      letter-spacing: 0.1em;
+      padding: 4px 7px;
+      border-radius: 4px;
+      font-weight: 600;
+      text-transform: uppercase;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.22);
+    }
+    .pill-badge.christmas {
+      background: #2C3A2F;
+      border-color: #2C3A2F;
+      color: #FAF7F2;
+    }
+    .section-kicker.christmas-kicker {
+      color: #2C3A2F;
+      font-weight: 600;
+    }
     .day-thumb {
       width: 100%;
       aspect-ratio: 4 / 5;
@@ -804,12 +839,19 @@
   </header>
 
   <div class="container">
-    <!-- 21-Day Selector Strip (3 Weeks of 7 Days) -->
-    <div class="section-kicker">
-      <span>EDITORIAL CALENDAR · WEEKS 1–3 (21 DAYS — CLICK ANY DAY TO PREVIEW &amp; POST)</span>
+    <!-- Christmas Special Edition Strip (7 Posts) -->
+    <div class="section-kicker christmas-kicker">
+      <span>✦ CHRISTMAS SPECIAL EDITION · 7 FESTIVE POSTS (DEC 20–26 — CLICK ANY DAY TO PREVIEW &amp; POST)</span>
       <span>4:5 EDITORIAL CAROUSELS (1080×1350)</span>
     </div>
-    <div id="daysGrid" class="days-grid"></div>
+    <div id="christmasDaysGrid" class="days-grid"></div>
+
+    <!-- Latest 7 Editorial Posts Strip -->
+    <div class="section-kicker">
+      <span>LATEST EDITORIAL CALENDAR · 7 RECENT POSTS (CLICK ANY DAY TO PREVIEW &amp; POST)</span>
+      <span>14 ACTIVE POSTS</span>
+    </div>
+    <div id="editorialDaysGrid" class="days-grid"></div>
 
     <!-- Main Editorial Studio -->
     <div id="studioGrid" class="studio-grid">
@@ -1029,8 +1071,8 @@
       } catch (e) {}
 
       renderCalendarStrip();
-      const firstVideoIdx = posts.findIndex(p => Boolean(p.video_url));
-      selectDay(firstVideoIdx !== -1 ? firstVideoIdx : 0);
+      const firstXmasIdx = posts.findIndex(p => p.edition === "christmas");
+      selectDay(firstXmasIdx !== -1 ? firstXmasIdx : 0);
     }
 
     function downloadCurrentSlide() {
@@ -1114,22 +1156,36 @@
       showToast(`📦 Descargando pack completo del Día ${p.day} (4 slides HD + caption copiado al portapapeles) en 1 solo clic!`);
     }
 
-    function renderCalendarStrip() {
-      const grid = document.getElementById('daysGrid');
-      grid.innerHTML = posts.map((p, idx) => `
-        <div class="day-card ${idx === currentDayIdx ? 'active' : ''}" onclick="selectDay(${idx})">
+    function renderCalendarCard(p, idx) {
+      const isXmas = p.edition === 'christmas';
+      return `
+        <div class="day-card ${isXmas ? 'christmas-card' : ''} ${idx === currentDayIdx ? 'active' : ''}" onclick="selectDay(${idx})">
           <div class="day-meta">
             <span>${p.weekday}</span>
             <span class="day-dot ${p.status === 'PUBLISHED' ? 'done' : ''}" title="${p.status}"></span>
           </div>
           <div style="position:relative;">
             <img class="day-thumb" src="${p.ig_slides[0]}" alt="${p.title}" />
+            ${isXmas ? `<span class="christmas-pill">✦ Christmas Edition</span>` : ''}
             ${p.video_url ? `<span style="position:absolute; top:6px; left:6px; background:#2C3628; color:#FAF7F2; font-size:9px; letter-spacing:0.12em; padding:4px 7px; border-radius:4px; font-weight:600; box-shadow:0 2px 6px rgba(0,0,0,0.2);">✦ 9:16 AI VIDEO</span>` : ''}
           </div>
           <div style="font-size:9.5px; letter-spacing:0.12em; color:var(--muted); text-transform:uppercase;">${p.edit_number}</div>
           <div class="day-title">${p.title}</div>
         </div>
-      `).join('');
+      `;
+    }
+
+    function renderCalendarStrip() {
+      const xmasGrid = document.getElementById('christmasDaysGrid');
+      const edGrid = document.getElementById('editorialDaysGrid');
+      const xmasCards = [];
+      const edCards = [];
+      posts.forEach((p, idx) => {
+        if (p.edition === 'christmas') xmasCards.push(renderCalendarCard(p, idx));
+        else edCards.push(renderCalendarCard(p, idx));
+      });
+      if (xmasGrid) xmasGrid.innerHTML = xmasCards.join('');
+      if (edGrid) edGrid.innerHTML = edCards.join('');
     }
 
     function selectDay(idx) {
@@ -1140,7 +1196,11 @@
       renderCalendarStrip();
 
       const editBadge = document.getElementById('currentEditBadge');
-      if (editBadge) editBadge.textContent = `${p.edit_number} · ${p.weekday}`;
+      if (editBadge) {
+        const isXmas = p.edition === 'christmas';
+        editBadge.textContent = isXmas ? `✦ CHRISTMAS · ${p.edit_number} · ${p.weekday}` : `${p.edit_number} · ${p.weekday}`;
+        editBadge.className = 'pill-badge' + (isXmas ? ' christmas' : '');
+      }
 
       const st = document.getElementById('currentStatusBadge');
       if (st) {
