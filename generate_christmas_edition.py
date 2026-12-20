@@ -615,9 +615,10 @@ def build_days_spec():
             "edit_title": "The Festive Toast",
             "edit_sub": "Costa Nova & Sabre Paris",
             "products": ["copa_champan_mar", "copa_vino_mar", "tenedor_pop_ivoire", "cuchillo_pop_ivoire"],
+            "ai_video_url": "assets/day_25/tiktok_reel_day_25.mp4",
             "ig_caption": "CHRISTMAS EDITION · THE FESTIVE TOAST — Clear sculpted glass and warm ivory cutlery for celebration nights.\n\nCosta Nova’s Mar champagne flutes and wine goblets paired with Sabre Paris’ Pop Ivoire forks and knives—simple silhouettes that catch candlelight across the whole evening.\n\nDiscover the festive glassware edit at nahiahome.com.\n\n#NahiaHome #FestiveTable #CostaNova #SabreParis #HolidayToast",
             "tiktok_caption": "CHRISTMAS EDITION · Raising a glass with Costa Nova Mar crystal stems and Sabre Paris Pop Ivoire cutlery. Shop at nahiahome.com #NahiaHome #FestiveTable #CostaNova #SabreParis #HolidayToast",
-            "audio_suggestion": "Winter Wonderland — Tony Bennett",
+            "audio_suggestion": "Christmas Time Is Here (Instrumental) — Vince Guaraldi Trio + Tableware ASMR",
             "ig_search_query": "Winter Wonderland Tony Bennett",
             "audio_options": [
                 {"title": "Winter Wonderland", "artist": "Tony Bennett", "search": "Winter Wonderland Tony Bennett", "tag": "Festive Jazz · 100% IG"},
@@ -754,12 +755,17 @@ def main():
         s4 = make_shop_the_edit_slide(d["edit_title"], d["edit_sub"], d["products"])
         s4.save(p4, quality=94)
 
+        ai_video_rel = d.get("ai_video_url", None)
         zip_filename = f"nahia_day_{day_num:02d}_all_slides.zip"
         zip_full_path = os.path.join(day_folder, zip_filename)
         with zipfile.ZipFile(zip_full_path, "w", zipfile.ZIP_DEFLATED) as zf:
             for idx_s, spath in enumerate([p1, p2, p3, p4], 1):
                 zf.write(spath, arcname=f"nahia_day_{day_num:02d}_slide_{idx_s}.jpg")
             zf.writestr(f"nahia_day_{day_num:02d}_caption.txt", d["ig_caption"])
+            if ai_video_rel:
+                v_abs = os.path.join(STUDIO_DIR, ai_video_rel)
+                if os.path.exists(v_abs):
+                    zf.write(v_abs, arcname=f"nahia_day_{day_num:02d}_ai_video.mp4")
 
         xmas_manifest.append({
             "day": day_num,
@@ -776,8 +782,8 @@ def main():
                 f"assets/day_{day_num:02d}/ig_slide_4_shop_edit.jpg",
             ],
             "zip_url": f"assets/day_{day_num:02d}/{zip_filename}",
-            "video_url": None,
-            "ig_video_url": None,
+            "video_url": ai_video_rel,
+            "ig_video_url": ai_video_rel,
             "ig_caption": d["ig_caption"],
             "tiktok_caption": d["tiktok_caption"],
             "audio_suggestion": d["audio_suggestion"],

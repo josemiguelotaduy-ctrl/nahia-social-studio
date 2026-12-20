@@ -1071,8 +1071,9 @@
       } catch (e) {}
 
       renderCalendarStrip();
+      const xmasVideoIdx = posts.findIndex(p => p.edition === "christmas" && Boolean(p.video_url));
       const firstXmasIdx = posts.findIndex(p => p.edition === "christmas");
-      selectDay(firstXmasIdx !== -1 ? firstXmasIdx : 0);
+      selectDay(xmasVideoIdx !== -1 ? xmasVideoIdx : (firstXmasIdx !== -1 ? firstXmasIdx : 0));
     }
 
     function downloadCurrentSlide() {
@@ -1167,7 +1168,7 @@
           <div style="position:relative;">
             <img class="day-thumb" src="${p.ig_slides[0]}" alt="${p.title}" />
             ${isXmas ? `<span class="christmas-pill">✦ Christmas Edition</span>` : ''}
-            ${p.video_url ? `<span style="position:absolute; top:6px; left:6px; background:#2C3628; color:#FAF7F2; font-size:9px; letter-spacing:0.12em; padding:4px 7px; border-radius:4px; font-weight:600; box-shadow:0 2px 6px rgba(0,0,0,0.2);">✦ 9:16 AI VIDEO</span>` : ''}
+            ${p.video_url ? `<span style="position:absolute; ${isXmas ? 'bottom:6px; left:6px; background:#9A7B4F;' : 'top:6px; left:6px; background:#2C3628;'} color:#FAF7F2; font-size:9px; letter-spacing:0.12em; padding:4px 7px; border-radius:4px; font-weight:600; box-shadow:0 2px 6px rgba(0,0,0,0.22);">✦ 9:16 AI VIDEO</span>` : ''}
           </div>
           <div style="font-size:9.5px; letter-spacing:0.12em; color:var(--muted); text-transform:uppercase;">${p.edit_number}</div>
           <div class="day-title">${p.title}</div>
